@@ -1,0 +1,690 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Canon MF4800 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF4700 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF8000C Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF8300C Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF5900 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon D1300 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF6700 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1133 series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon D1180/MF6680</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon D1150/D1170</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon D1120</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF6640</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF4500 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF4400 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF4500w Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF4400w Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR2525</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2530</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2535</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2545</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2520</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR1730</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1740</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1750</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF8200C Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF8500C Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP7100Cn</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP7110Cw</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1019</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1018</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1022</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1023</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1021</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1020</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1024</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR1025</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR2020</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2016</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2022</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2025</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2030</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2018</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2320</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2318</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2420</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2422</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon iR2002/2202</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon MF9280</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF9220</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR C1028</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR C1030</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF9100 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF9100/9300 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR C1022</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR C1021</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon iR C2110</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF7450</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon MF7330</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon MF7470</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon MF7460</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon LC800</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon L3000</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LC600 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF6100 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon MF6800 Series</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP6040</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP6030w/6018w</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP6230</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP6240</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP6230dn</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP6230dw</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon L1000</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>0</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>0</integer>
+	</dict>
+	<key>Canon LBP4500</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon LBP8900</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>0</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon LBP9950C</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+	<key>Canon LBP9900C</key>
+	<dict>
+		<key>FunctionType</key>
+		<integer>1</integer>
+		<key>IsColor</key>
+		<integer>1</integer>
+		<key>PrintFeedDirection</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>

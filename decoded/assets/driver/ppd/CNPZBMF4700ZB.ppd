@@ -1,0 +1,380 @@
+*PPD-Adobe: "4.3"
+*%
+*%  Copyright CANON INC. 2012
+*%  CUPS printer driver for Canon printer devices
+*%
+
+*FormatVersion: "4.3"
+*FileVersion: "10.1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "CNLZ00B0.PPD"
+*Manufacturer: "Canon"
+*Product: "(Canon MF4700)"
+*Product: "(Canon MF4700 Series)"
+*cupsVersion: 1.1
+*cupsManualCopies: False
+*cupsModelNumber: 110
+*cupsFilter: "application/pdf 0 /Library/Printers/Canon/CUPS_MF_Printer/Bins/capdftopdl"
+*ModelName: "Canon MF4700 Series"
+*ShortNickName: "MF4700 Series"
+*NickName: "Canon MF4700 Series"
+*PSVersion: "(3010.000) 550"
+*PSVersion: "(3010.000) 651"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "71"
+*LandscapeOrientation: Plus90
+*VariablePaperSize: False
+*TTRasterizer: Type42
+
+*%CNPrintLang: UFR2
+*CNDriverRootPath: "/Library/Printers/Canon/CUPS_MF_Printer"
+*CNPDLType: "BDL"
+
+*CNOptCalibType: "4"
+*CNPrinterName: "Canon MF4700 Series UFRII LT"
+*CNCHGPrinterName: "JP:Canon MF4700 Series CARPS2"
+*CNPrtColorSpace: "K"
+*CNHostRotation: "True"
+*CNHTPattern2: "444"
+*CN_PDL_Version: "4096"
+*CN_PDL_CustomVersion: "4225"
+*CN_PDL_Boundary: "32"
+*CN_PDL_ImageMode: "JBIG"
+*CN_PDL_TopLineRetouch: "16"
+*CN_PDL_BottomLineRetouch: "16"
+*CN_PDL_ContinuousLineRetouch: "16"
+*CN_PDL_Retouch_Mode2: "4608"
+*CN_PDL_OPAL_BDLSetPaperSource: "1"
+*CNFilterCommunicationMode: "Filter"
+*CNBidiModeIP: "Uni_Di"
+*CNBidiModeUSB: "Uni_Di"
+*CNInfo_CalibrationType: "4"
+*CN_AS_PDFInterpreter: "/Libs/libxpi_pdfrip.dylib"
+*CN_AS_ColorUDI: "/Libs/libudi_colorudi.dylib"
+*CN_AS_RIP: "/Libs/libudi_orca.dylib"
+*CN_AS_NAVY: "/Libs/libudi_bdlwriter.dylib"
+*CN_AS_NAVYPDL: "/Libs/libudi_bdlwriter_Vector.dylib"
+*CN_AS_NAVYRST: "/Libs/libudi_bdlwriter_Raster.dylib"
+*CN_AS_Coral: "/Libs/libcoral.dylib"
+*CN_AS_CMATCH: "/Libs/ColorGearCMMC.cmm"
+*CN_AS_ColorTrans: "/Libs/libcaewcm.dylib"
+*CN_AS_Recipe: "/Recipe/CNPZBMF4700ZB.rcp"
+*CN_Prot_CommonFlag: "120,141,160,220,280"
+*CN_Prot_JobScriptFlag: "120"
+*CN_Prot_BinderScriptFlag: "100,139,140,261"
+*CN_Prot_DocumentScriptFlag: "300,340"
+
+*APDialogExtension: "/Library/Printers/Canon/CUPS_MF_Printer/PDEs/BasicSettingsPDE.plugin"
+*APDialogExtension: "/Library/Printers/Canon/CUPS_MF_Printer/PDEs/AdvancedSettingsPDE.plugin"
+
+*APAutoSetupTool: "/Library/Printers/Canon/CUPS_MF_Printer/Utilities/autoSetupTool.app/Contents/MacOS/autoSetupTool"
+*APPrinterIconPath: "/Library/Printers/Canon/CUPS_MF_Printer/Icons/LO-3L/Printer.icns"
+
+*CNInfo_AnalyzeLibPath: "/Library/Printers/Canon/CUPS_MF_Printer/Libs/libinfo_analyze.dylib"
+*CNInfo_CUPSCommLibPath: "/Library/Printers/Canon/CUPS_MF_Printer/Libs/libCUPS_Communicator.dylib"
+
+*CNAnlz_DriverName: "LO-3F-2"
+
+*OpenUI *PageSize/Page Size: PickOne
+*DefaultPageSize: A5
+*PageSize Letter/Letter: "<</PageSize[612 792]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize Legal/Legal: "<</PageSize[612 1008]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A5/A5: "<</PageSize[420 595]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A4/A4: "<</PageSize[595 842]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion: PickOne
+*DefaultPageRegion: A5
+*PageRegion Letter/Letter: "<</PageSize[612 792]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion Legal/Legal: "<</PageSize[612 1008]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A5/A5: "<</PageRegion[420 595]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A4/A4: "<</PageSize[595 842]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: A5
+*ImageableArea Letter/Letter: "14.173 14.173 597.827 777.827"
+*ImageableArea Legal/Legal: "14.173 14.173 597.827 993.827"
+*ImageableArea A5/A5: "14.173 14.173 405.827 580.827"
+*ImageableArea A4/A4: "14.173 14.173 580.827 827.827"
+
+*DefaultPaperDimension: A5
+*PaperDimension Letter/Letter: "612 792"
+*PaperDimension Legal/Legal: "612 1008"
+*PaperDimension A5/A5: "420 595"
+*PaperDimension A4/A4: "595 842"
+
+*CustomPageSize True: "pop pop pop <</PageSize [5 -2 roll] /ImagingBBox null
+ /DeferredMediaSelection true /Policies <</PageSize 2>> >> setpagedevice"
+*End
+
+*ParamCustomPageSize Width: 1 points 216 612.283
+*ParamCustomPageSize Height: 2 points 360 1009.133
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+*MaxMediaWidth: "612.283"
+*MaxMediaHeight: "1009.133"
+*CenterRegistered: False
+*HWMargins: 14.173 14.173 14.173 14.173
+
+*OpenUI *Collate/Collated: Boolean
+*DefaultCollate: True
+*Collate True/On: "<<>>setpagedevice"
+*CloseUI: *Collate
+
+*OpenUI *CNSpecialPrintMode/Improve Toner Fixing: PickOne
+*DefaultCNSpecialPrintMode: Mode2
+*CNSpecialPrintMode Mode2/Standard: "<< >>setpagedevice"
+*CloseUI: *CNSpecialPrintMode
+
+*OpenUI *Resolution/Quality: PickOne
+*DefaultResolution: 600x600dpi
+*Resolution 600x600dpi/Standard: "<</HWResolution[600 600]>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenUI *CNGradation/Gradation: PickOne
+*DefaultCNGradation: Normal
+*CNGradation Normal/Normal: "<< >>setpagedevice"
+*CloseUI: *CNGradation
+
+*OpenUI *CNHalftone/Halftones: PickOne
+*DefaultCNHalftone: pattern2
+*CNHalftone pattern2/Pattern 2: "<< >>setpagedevice"
+*CloseUI: *CNHalftone
+
+*OpenUI *CNJobExecMode/Job Processing: PickOne
+*DefaultCNJobExecMode: print
+*CNJobExecMode print/Print: "<< >>setpagedevice"
+*CloseUI: *CNJobExecMode
+
+*%CNJobAccount: False
+*%CNSecuredPrint: False
+*%CNMailBox: False
+*%CNInputSelect: False
+*%CNDisableJobAccountingBW: False
+*CNShiftStartPrintPosType: "0"
+*%CNJobNote: False
+*%CNOverlay: False
+
+*CNMaxBoxNum: "99"
+*CNMaxDocStr: "32"
+*CNMaxCopies: "99"
+*CNMaxGutter: "50"
+*CNListIDMediaType: "28"
+*CNTblInputSlot: "5"
+
+*%CNUIConfFlag: "0"
+
+*%CNUIValue: *CNPDEBsWName(Bs02m):False
+*%CNUIValue: *CNPDEAsWName(As05m):False
+
+*%CNUIValue: *CNTargetCountry(EU):False
+
+*%CNUIValue: *CNHalftoneType(2):False
+
+*%CNUIValue: *CNHelpName(/Library/Printers/Canon/CUPS_MF_Printer/Manual/CanonMFHelp.help):False
+*%CNUIValue: *CNHelpAppleTitle(Canon MF Printer Driver Help):False
+*%CNUIValue: *CNHelpBsPath(print/5300_basic.html):False
+*%CNUIValue: *CNHelpAsPath(print/5500_advanced.html):False
+
+*%CNUIValue: *CNDIPath(/Library/Printers/Canon/CUPS_MF_Printer/Icons/LO-3L):False
+*%CNUIValue: *CNDISmallPath(/Library/Printers/Canon/CUPS_MF_Printer/Icons/SmallIcons):False
+
+*%CNUIValue: *CNTonerFixingType(1):False
+
+*%CNUIValue: *CNPrinterInfoPath(/Library/Printers/Canon/CUPS_MF_Printer/Info/PrinterInfo.plugin):False
+
+*%CNUIValue: *CNCUNonSupportFeederRate(False):False
+*%CNUIValue: *CNCUNonSupportPaperType(False):False
+*%CNUIValue: *CNCUNonSupportPaperName(True):False
+
+*%
+*% End of PPD file.
+*%
+
+*cupsLanguages: "de es fr it ja ko nl zh_CN zh_TW"
+
+*de.Translation PageSize/Page Size: ""
+*de.PageSize Letter/Letter: ""
+*de.PageSize Legal/US Lang: ""
+*de.PageSize A4/A4: ""
+*de.Translation PageRegion/Page Region: ""
+*de.PageRegion Letter/Letter: ""
+*de.PageRegion Legal/US Lang: ""
+*de.PageRegion A4/A4: ""
+*de.Translation Collate/Collate: ""
+*de.Collate True/Ein: ""
+*de.Translation CNSpecialPrintMode/Tonerfixierung verbessern: ""
+*de.CNSpecialPrintMode Mode2/Standard: ""
+*de.Translation Resolution/Qualität: ""
+*de.Resolution 600x600dpi/Standard: ""
+*de.Translation CNGradation/Farbabstufung: ""
+*de.Translation CNHalftone/Halbton: ""
+*de.CNHalftone pattern2/Muster 2: ""
+*de.Translation CNJobExecMode/Auftragsverarbeitung: ""
+*de.CNJobExecMode print/Drucken: ""
+
+*es.Translation PageSize/Page Size: ""
+*es.PageSize Letter/Carta US: ""
+*es.PageSize Legal/Legal: ""
+*es.PageSize A4/A4: ""
+*es.Translation PageRegion/Page Region: ""
+*es.PageRegion Letter/Carta US: ""
+*es.PageRegion Legal/Legal: ""
+*es.PageRegion A4/A4: ""
+*es.Translation Collate/Recopilado: ""
+*es.Collate True/Activado: ""
+*es.Translation CNSpecialPrintMode/Mejorar la fijación del tóner: ""
+*es.CNSpecialPrintMode Mode2/Estándar: ""
+*es.Translation Resolution/Calidad: ""
+*es.Resolution 600x600dpi/Estándar: ""
+*es.Translation CNGradation/Gradación: ""
+*es.Translation CNHalftone/Medios tonos: ""
+*es.CNHalftone pattern2/Patrón 2: ""
+*es.Translation CNJobExecMode/Procesamiento del trabajo: ""
+*es.CNJobExecMode print/Imprimir: ""
+
+*fr.Translation PageSize/Page Size: ""
+*fr.PageSize Letter/Lettre: ""
+*fr.PageSize Legal/Légal US: ""
+*fr.PageSize A4/A4: ""
+*fr.Translation PageRegion/Page Region: ""
+*fr.PageRegion Letter/Lettre: ""
+*fr.PageRegion Legal/Légal US: ""
+*fr.PageRegion A4/A4: ""
+*fr.Translation Collate/Assemblées: ""
+*fr.Collate True/Activé: ""
+*fr.Translation CNSpecialPrintMode/Améliorer la fixation du toner : ""
+*fr.CNSpecialPrintMode Mode2/Standard: ""
+*fr.Translation Resolution/Qualité : ""
+*fr.Resolution 600x600dpi/Standard: ""
+*fr.Translation CNGradation/Gradation : ""
+*fr.Translation CNHalftone/Demi-tons : ""
+*fr.CNHalftone pattern2/Motif 2: ""
+*fr.Translation CNJobExecMode/Traitement du travail : ""
+*fr.CNJobExecMode print/Imprimer: ""
+
+*it.Translation PageSize/Page Size: ""
+*it.PageSize Letter/Lettera USA: ""
+*it.PageSize Legal/Legale USA: ""
+*it.PageSize A4/A4: ""
+*it.Translation PageRegion/Page Region: ""
+*it.PageRegion Letter/Lettera USA: ""
+*it.PageRegion Legal/Legale USA: ""
+*it.PageRegion A4/A4: ""
+*it.Translation Collate/Fascicola copie: ""
+*it.Collate True/Attivato: ""
+*it.Translation CNSpecialPrintMode/Migliora fissaggio toner: ""
+*it.CNSpecialPrintMode Mode2/Standard: ""
+*it.Translation Resolution/Qualità: ""
+*it.Resolution 600x600dpi/Standard: ""
+*it.Translation CNGradation/Gradazione: ""
+*it.Translation CNHalftone/Mezzitoni: ""
+*it.CNHalftone pattern2/Motivo 2: ""
+*it.Translation CNJobExecMode/Elaborazione processo: ""
+*it.CNJobExecMode print/Stampa: ""
+
+*ja.Translation PageSize/Page Size: ""
+*ja.PageSize Letter/レター: ""
+*ja.PageSize Legal/リーガル: ""
+*ja.PageSize A4/A4: ""
+*ja.Translation PageRegion/Page Region: ""
+*ja.PageRegion Letter/レター: ""
+*ja.PageRegion Legal/リーガル: ""
+*ja.PageRegion A4/A4: ""
+*ja.Translation Collate/丁合い: ""
+*ja.Collate True/する: ""
+*ja.Translation CNSpecialPrintMode/トナー定着改善 : ""
+*ja.CNSpecialPrintMode Mode2/標準: ""
+*ja.Translation Resolution/印刷品質 : ""
+*ja.Resolution 600x600dpi/標準: ""
+*ja.Translation CNGradation/階調 : ""
+*ja.CNGradation Normal/標準: ""
+*ja.Translation CNHalftone/中間調 : ""
+*ja.CNHalftone pattern2/パターン2: ""
+*ja.Translation CNJobExecMode/ジョブの処理方法 : ""
+*ja.CNJobExecMode print/印刷: ""
+
+*ko.Translation PageSize/Page Size: ""
+*ko.PageSize Letter/Letter: ""
+*ko.PageSize Legal/Legal: ""
+*ko.PageSize A4/A4: ""
+*ko.Translation PageRegion/Page Region: ""
+*ko.PageRegion Letter/Letter: ""
+*ko.PageRegion Legal/Legal: ""
+*ko.PageRegion A4/A4: ""
+*ko.Translation Collate/한 부씩: ""
+*ko.Collate True/설정: ""
+*ko.Translation CNSpecialPrintMode/토너 고정 개선: ""
+*ko.CNSpecialPrintMode Mode2/표준: ""
+*ko.Translation Resolution/품질: ""
+*ko.Resolution 600x600dpi/표준: ""
+*ko.Translation CNGradation/계조: ""
+*ko.Translation CNHalftone/중간톤: ""
+*ko.CNHalftone pattern2/패턴 2: ""
+*ko.Translation CNJobExecMode/작업 처리: ""
+*ko.CNJobExecMode print/인쇄: ""
+
+*nl.Translation PageSize/Page Size: ""
+*nl.PageSize Letter/Letter: ""
+*nl.PageSize Legal/Legal: ""
+*nl.PageSize A4/A4: ""
+*nl.Translation PageRegion/Page Region: ""
+*nl.PageRegion Letter/Letter: ""
+*nl.PageRegion Legal/Legal: ""
+*nl.PageRegion A4/A4: ""
+*nl.Translation Collate/Gesorteerd: ""
+*nl.Collate True/Aan: ""
+*nl.Translation CNSpecialPrintMode/Tonerfixatie verbeteren: ""
+*nl.CNSpecialPrintMode Mode2/Standaard: ""
+*nl.Translation Resolution/Kwaliteit: ""
+*nl.Resolution 600x600dpi/Standaard: ""
+*nl.Translation CNGradation/Gradatie: ""
+*nl.Translation CNHalftone/Halftonen: ""
+*nl.CNHalftone pattern2/Patroon 2: ""
+*nl.Translation CNJobExecMode/Taakverwerking: ""
+*nl.CNJobExecMode print/Druk af: ""
+
+*zh_CN.Translation PageSize/Page Size: ""
+*zh_CN.PageSize Letter/Letter: ""
+*zh_CN.PageSize Legal/Legal: ""
+*zh_CN.PageSize A4/A4: ""
+*zh_CN.Translation PageRegion/Page Region: ""
+*zh_CN.PageRegion Letter/Letter: ""
+*zh_CN.PageRegion Legal/Legal: ""
+*zh_CN.PageRegion A4/A4: ""
+*zh_CN.Translation Collate/逐份: ""
+*zh_CN.Collate True/开: ""
+*zh_CN.Translation CNSpecialPrintMode/改进墨粉定影: ""
+*zh_CN.CNSpecialPrintMode Mode2/标准: ""
+*zh_CN.Translation Resolution/质量: ""
+*zh_CN.Resolution 600x600dpi/标准: ""
+*zh_CN.Translation CNGradation/渐变: ""
+*zh_CN.Translation CNHalftone/半色调: ""
+*zh_CN.CNHalftone pattern2/模式 2: ""
+*zh_CN.Translation CNJobExecMode/作业处理: ""
+*zh_CN.CNJobExecMode print/打印: ""
+
+*zh_TW.Translation PageSize/Page Size: ""
+*zh_TW.PageSize Letter/Letter: ""
+*zh_TW.PageSize Legal/Legal: ""
+*zh_TW.PageSize A4/A4: ""
+*zh_TW.Translation PageRegion/Page Region: ""
+*zh_TW.PageRegion Letter/Letter: ""
+*zh_TW.PageRegion Legal/Legal: ""
+*zh_TW.PageRegion A4/A4: ""
+*zh_TW.Translation Collate/分頁: ""
+*zh_TW.Collate True/開: ""
+*zh_TW.Translation CNSpecialPrintMode/增強碳粉定影: ""
+*zh_TW.CNSpecialPrintMode Mode2/標準: ""
+*zh_TW.Translation Resolution/品質: ""
+*zh_TW.Resolution 600x600dpi/標準: ""
+*zh_TW.Translation CNGradation/漸層: ""
+*zh_TW.Translation CNHalftone/半色調: ""
+*zh_TW.CNHalftone pattern2/式樣 2: ""
+*zh_TW.Translation CNJobExecMode/工作處理: ""
+*zh_TW.CNJobExecMode print/列印: ""

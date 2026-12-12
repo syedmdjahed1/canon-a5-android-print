@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>VECTOR</key>
+	<string>CNPZUVECTORZU</string>
+	<key>VECTORNCA</key>
+	<string>CNPZUVECTORNCAZU</string>
+	<key>VECTORNCAIJ</key>
+	<string>CNPZUVECTORNCAIJZU</string>
+    <key>VECTORNCAIJA4</key>
+    <string>CNPZUVECTORNCAIJA4ZU</string>
+	<key>VECTORXPT2LITE</key>
+	<string>CNPZUVECTORXPT2LITEZU</string>
+	<key>ANYPLACE</key>
+	<string>CNPZUANYPLACEZU</string>
+	<key>BDLJPEG</key>
+	<string>CNPZUBDLJPEGZU</string>
+	<key>BDLJPEGRESEND</key>
+	<string>CNPZUBDLJPEGRESENDZU</string>
+	<key>BDLJPEGRESENDBIDI</key>
+	<string>CNPZUBDLJPEGRESENDBIDIZU</string>
+	<key>PDFDIRECT</key>
+	<string>CNPZUPDFDIRECTZU</string>
+	<key>PDFDIRECTBDLJPEGRESEND</key>
+	<string>CNPZUPDFDIRECTBDLJPEGRESENDZU</string>
+	<key>PDFDIRECTNCA</key>
+	<string>CNPZUPDFDIRECTNCAZU</string>
+	<key>PDFDIRECTNCAIJ</key>
+	<string>CNPZUPDFDIRECTNCAIJZU</string>
+    <key>PDFDIRECTNCAIJA4</key>
+    <string>CNPZUPDFDIRECTNCAIJA4ZU</string>
+	<key>PDFDIRECTXPT2LITE</key>
+	<string>CNPZUPDFDIRECTXPT2LITEZU</string>
+	<key>Canon MF4800 Series</key>
+	<string>CNPZBMF4800ZB</string>
+	<key>Canon MF4700 Series</key>
+	<string>CNPZBMF4700ZB</string>
+	<key>Canon MF8000C Series</key>
+	<string>CNPZBMF8000CZB</string>
+	<key>Canon MF8300C Series</key>
+	<string>CNPZBMF8300CZB</string>
+	<key>Canon MF5900 Series</key>
+	<string>CNPZBMF5900ZB</string>
+	<key>Canon D1300 Series</key>
+	<string>CNPZBD1300ZB</string>
+	<key>Canon MF6700 Series</key>
+	<string>CNPZBMF6700ZB</string>
+	<key>Canon iR1133 series</key>
+	<string>CNPZBIR1133ZB</string>
+	<key>Canon D1180/MF6680</key>
+	<string>CNPZBMF6600ZB</string>
+	<key>Canon D1150/D1170</key>
+	<string>CNPZBMF6600ZB</string>
+	<key>Canon D1120</key>
+	<string>CNPZBMF6600ZB</string>
+	<key>Canon MF6640</key>
+	<string>CNPZBMF6600ZB</string>
+	<key>Canon MF4500 Series</key>
+	<string>CNPZBMF4500ZB</string>
+	<key>Canon MF4400 Series</key>
+	<string>CNPZBMF4400ZB</string>
+	<key>Canon MF4500w Series</key>
+	<string>CNPZBMF4500WZB</string>
+	<key>Canon MF4400w Series</key>
+	<string>CNPZBMF4400WZB</string>
+	<key>Canon iR2525</key>
+	<string>CNPZUIR2525ZU</string>
+	<key>Canon iR2530</key>
+	<string>CNPZUIR2525ZU</string>
+	<key>Canon iR2535</key>
+	<string>CNPZUIR2535ZU</string>
+	<key>Canon iR2545</key>
+	<string>CNPZUIR2535ZU</string>
+	<key>Canon iR2520</key>
+	<string>CNPZUIR2520ZU</string>
+	<key>Canon iR1730</key>
+	<string>CNPZUIR1730ZU</string>
+	<key>Canon iR1740</key>
+	<string>CNPZUIR1730ZU</string>
+	<key>Canon iR1750</key>
+	<string>CNPZUIR1730ZU</string>
+	<key>Canon MF8200C Series</key>
+	<string>CNPZBMF8200CZB</string>
+	<key>Canon MF8500C Series</key>
+	<string>CNPZBMF8500CZB</string>
+	<key>Canon LBP7100Cn</key>
+	<string>CNPZNLBP7100CZN</string>
+	<key>Canon LBP7110Cw</key>
+	<string>CNPZNLBP7100CZN</string>
+	<key>Canon iR1018</key>
+	<string>CNPZUIR1018ZU</string>
+	<key>Canon iR1022</key>
+	<string>CNPZUIR1018ZU</string>
+	<key>Canon iR1023</key>
+	<string>CNPZUIR1018ZU</string>
+	<key>Canon iR1020</key>
+	<string>CNPZUIR1020ZU</string>
+	<key>Canon iR1024</key>
+	<string>CNPZUIR1020ZU</string>
+	<key>Canon iR1025</key>
+	<string>CNPZUIR1020ZU</string>
+	<key>Canon iR2020</key>
+	<string>CNPZUIR2020ZU</string>
+	<key>Canon iR2016</key>
+	<string>CNPZUIR2016ZU</string>
+	<key>Canon iR2022</key>
+	<string>CNPZUIR2022ZU</string>
+	<key>Canon iR2025</key>
+	<string>CNPZUIR2022ZU</string>
+	<key>Canon iR2030</key>
+	<string>CNPZUIR2022ZU</string>
+	<key>Canon iR2018</key>
+	<string>CNPZUIR2018ZU</string>
+	<key>Canon iR2320</key>
+	<string>CNPZUIR2318ZU</string>
+	<key>Canon iR2318</key>
+	<string>CNPZUIR2318ZU</string>
+	<key>Canon iR2420</key>
+	<string>CNPZUIR2420ZU</string>
+	<key>Canon iR2422</key>
+	<string>CNPZUIR2422ZU</string>
+	<key>Canon iR2002/2202</key>
+	<string>CNPZUIR2002ZU</string>
+	<key>Canon MF9280</key>
+	<string>CNPZUMF9200ZU</string>
+	<key>Canon MF9220</key>
+	<string>CNPZUMF9200ZU</string>
+	<key>Canon iR C1028</key>
+	<string>CNPZUIRC1028ZU</string>
+	<key>Canon iR C1030</key>
+	<string>CNPZUIRC1028ZU</string>
+	<key>Canon MF9100 Series</key>
+	<string>CNPZUMF9100ZU</string>
+	<key>Canon MF9100/9300 Series</key>
+	<string>CNPZUMF9100ZU</string>
+	<key>Canon iR C1022</key>
+	<string>CNPZUIRC1021ZU</string>
+	<key>Canon iR C1021</key>
+	<string>CNPZUIRC1021ZU</string>
+	<key>Canon iR C2110</key>
+	<string>CNPZUIRC2110ZU</string>
+	<key>Canon MF7450</key>
+	<string>CNPZUMF7300ZU</string>
+	<key>Canon MF7470</key>
+	<string>CNPZUMF7400ZU</string>
+	<key>Canon MF7460</key>
+	<string>CNPZUMF7400ZU</string>
+	<key>Canon LC800</key>
+	<string>CNPZULC800ZU</string>
+	<key>Canon L3000</key>
+	<string>CNPZULC800ZU</string>
+	<key>Canon LC600 Series</key>
+	<string>CNPZBLC600ZB</string>
+	<key>Canon LBP6040</key>
+	<string>CNPZNLBP6030ZN</string>
+	<key>Canon LBP6030w/6018w</key>
+	<string>CNPZNLBP6030ZN</string>
+	<key>Canon LBP6230</key>
+	<string>CNPZNLBP6230ZN</string>
+	<key>Canon LBP6240</key>
+	<string>CNPZNLBP6230ZN</string>
+	<key>Canon LBP6230dn</key>
+	<string>CNPZNLBP6230ZN</string>
+	<key>Canon LBP6230dw</key>
+	<string>CNPZNLBP6230ZN</string>
+	<key>Canon L1000</key>
+	<string>CNPZUL1000ZU</string>
+</dict>
+</plist>

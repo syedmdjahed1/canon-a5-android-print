@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<string>Canon iR1133 series</string>
+	<string>Canon MF6100 Series</string>
+	<string>Canon MF6800 Series</string>
+	<string>Canon MF220 Series</string>
+	<string>Canon MF210 Series</string>
+	<string>Canon iR-ADV C9280</string>
+	<string>Canon iR-ADV C9270</string>
+	<string>Canon iR-ADV C7270</string>
+	<string>Canon iR-ADV C7260</string>
+	<string>Canon iR-ADV C7280</string>
+	<string>Canon iR-ADV 8205</string>
+	<string>Canon iR-ADV 8295</string>
+	<string>Canon iR-ADV 8285</string>
+	<string>Canon iR-ADV 6275</string>
+	<string>Canon iR-ADV 6265</string>
+	<string>Canon iR-ADV 6255</string>
+	<string>Canon iR-ADV C5255</string>
+	<string>Canon iR-ADV C5250</string>
+	<string>Canon iR-ADV C5240</string>
+	<string>Canon iR-ADV C5235</string>
+	<string>Canon iR-ADV C2230</string>
+	<string>Canon iR-ADV C2220</string>
+	<string>Canon iR-ADV C2225</string>
+	<string>Canon iR-ADV C2218</string>
+	<string>Canon LBP7780C</string>
+	<string>Canon LBP5480</string>
+	<string>Canon LBP6710</string>
+	<string>Canon LBP6780</string>
+	<string>Canon LBP3580</string>
+	<string>Canon iR-ADV 4045</string>
+	<string>Canon iR-ADV 4051</string>
+	<string>Canon iR-ADV 4035</string>
+	<string>Canon iR-ADV 4025</string>
+	<string>Canon iR-ADV 6075</string>
+	<string>Canon iR-ADV 6065</string>
+	<string>Canon iR-ADV 6055</string>
+	<string>Canon iR-ADV 8105</string>
+	<string>Canon iR-ADV 8095</string>
+	<string>Canon iR-ADV 8085</string>
+	<string>Canon iR-ADV C5051</string>
+	<string>Canon iR-ADV C5045</string>
+	<string>Canon iR-ADV C5035</string>
+	<string>Canon iR-ADV C5030</string>
+	<string>Canon iR-ADV C9075</string>
+	<string>Canon iR-ADV C9065</string>
+	<string>Canon iR-ADV C9070</string>
+	<string>Canon iR-ADV C9060</string>
+	<string>Canon iR-ADV C7065</string>
+	<string>Canon iR-ADV C7055</string>
+	<string>Canon iR-ADV C2030i</string>
+	<string>Canon iR-ADV C2020i</string>
+	<string>Canon iR-ADV C2030L</string>
+	<string>Canon iR-ADV C2020L</string>
+	<string>Canon iR-ADV C2030</string>
+	<string>Canon iR-ADV C2020</string>
+	<string>Canon iR-ADV C2025</string>
+	<string>Canon LBP9510C</string>
+	<string>Canon LBP9650C</string>
+	<string>Canon LBP6600</string>
+	<string>Canon LBP6670</string>
+	<string>Canon LBP6680</string>
+	<string>Canon LBP3480</string>
+	<string>Canon LBP7600C</string>
+	<string>Canon LBP7660C</string>
+	<string>Canon LBP7680C</string>
+	<string>Canon LBP5280</string>
+	<string>Canon LBP6700</string>
+	<string>Canon LBP6750</string>
+	<string>Canon LBP3560</string>
+	<string>Canon LBP8630</string>
+	<string>Canon LBP8620</string>
+	<string>Canon LBP8610</string>
+	<string>Canon LBP6650</string>
+	<string>Canon LBP3470</string>
+	<string>Canon LBP9600C</string>
+	<string>Canon LBP9500C</string>
+	<string>Canon LBP5910M</string>
+	<string>Canon LBP5910</string>
+	<string>Canon LBP7700C</string>
+	<string>Canon LBP7750C</string>
+	<string>Canon LBP5460</string>
+	<string>Canon LBP4500</string>
+	<string>Canon iR-ADV 500</string>
+	<string>Canon iR-ADV 400</string>
+	<string>Canon iR-ADV 4245</string>
+	<string>Canon iR-ADV 4251</string>
+	<string>Canon iR-ADV 4235</string>
+	<string>Canon iR-ADV 4225</string>
+	<string>Canon LBP5970</string>
+	<string>Canon iR C2570</string>
+	<string>Canon iR 2570C EUR</string>
+	<string>Canon iR C3170</string>
+	<string>Canon iR 3170C EUR</string>
+	<string>Canon iR5070</string>
+	<string>Canon iR6570</string>
+	<string>Canon iR5570</string>
+	<string>Canon iR C3380</string>
+	<string>Canon iR C2880</string>
+	<string>Canon iR C6880</string>
+	<string>Canon iR C5880</string>
+	<string>Canon iR C5068</string>
+	<string>Canon iR C5058</string>
+	<string>Canon iR 6880C EUR</string>
+	<string>Canon iR 5880C EUR</string>
+	<string>Canon iR C5870</string>
+	<string>Canon iR 5870C EUR</string>
+	<string>Canon iR C6870</string>
+	<string>Canon iR 6870C EUR</string>
+	<string>Canon iR3025</string>
+	<string>Canon iR3030</string>
+	<string>Canon iR3045</string>
+	<string>Canon iR3035</string>
+	<string>Canon iR2230</string>
+	<string>Canon iR2830</string>
+	<string>Canon iR3530</string>
+	<string>Canon iR4530</string>
+	<string>Canon iR2870</string>
+	<string>Canon iR2270</string>
+	<string>Canon iR4570</string>
+	<string>Canon iR3570</string>
+	<string>Canon iR7105</string>
+	<string>Canon iR7095</string>
+	<string>Canon iR7086</string>
+	<string>Canon LBP5400</string>
+	<string>Canon LBP5360</string>
+	<string>Canon LBP3970</string>
+	<string>Canon LBP3920</string>
+	<string>Canon LBP3930</string>
+	<string>Canon LBP3910</string>
+	<string>Canon LBP3950</string>
+	<string>Canon LBP3900</string>
+	<string>Canon LBP3460</string>
+	<string>Canon LBP3410</string>
+	<string>Canon iR C5185</string>
+	<string>Canon iR C5180</string>
+	<string>Canon iR C4580</string>
+	<string>Canon iR C3880</string>
+	<string>Canon iR C4080</string>
+	<string>Canon iR C3580</string>
+	<string>Canon iR C3080</string>
+	<string>Canon iR C3480</string>
+	<string>Canon iR C2550</string>
+	<string>Canon iR C2380</string>
+	<string>Canon iR5075</string>
+	<string>Canon iR5065</string>
+	<string>Canon iR5055</string>
+	<string>Canon iR5050</string>
+	<string>Canon iR3225</string>
+	<string>Canon iR3245</string>
+	<string>Canon iR3235</string>
+	<string>Canon iR3230</string>
+	<string>Canon LBP3980M</string>
+	<string>Canon LBP3980</string>
+	<string>Canon iR7270N</string>
+	<string>Canon iR8070</string>
+	<string>Canon iR8570N</string>
+	<string>Canon iR85PLUS</string>
+	<string>Canon iR9070</string>
+	<string>Canon iR105i</string>
+	<string>Canon iR105PLUS</string>
+	<string>Canon iR C2580</string>
+	<string>Canon iR C3180</string>
+	<string>Canon iR 3180C EUR</string>
+	<string>Canon LBP3370</string>
+	<string>Canon LBP3360</string>
+	<string>Canon LBP9520C</string>
+	<string>Canon LBP9660C</string>
+	<string>Canon LBP8730</string>
+	<string>Canon LBP8720</string>
+	<string>Canon LBP8710</string>
+	<string>Canon LBP8780</string>
+	<string>Canon LBP8750</string>
+	<string>Canon iR-ADV C350</string>
+	<string>Canon iR-ADV C350P</string>
+	<string>Canon iR-ADV C250</string>
+	<string>Canon iR-ADV C351</string>
+	<string>Canon iPR C800</string>
+	<string>Canon LBP8900</string>
+	<string>Canon iPR C600</string>
+	<string>Canon LBP9950C</string>
+	<string>Canon LBP9900C</string>
+	<string>Canon LBP843Ci</string>
+	<string>Canon LBP843Cx</string>
+	<string>Canon LBP842C</string>
+	<string>Canon LBP841C</string>
+	<string>Canon LBP841Cdn</string>
+	<string>Canon iPR C650</string>
+	<string>Canon iPR C850</string>
+	<string>Canon iPR C750</string>
+	<string>Canon iPR C910</string>
+	<string>Canon iPR C810</string>
+	<string>Canon iPR C710</string>
+	<string>Canon iPR C660</string>
+</array>
+</plist>

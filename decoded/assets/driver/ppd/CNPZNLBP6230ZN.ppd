@@ -1,0 +1,409 @@
+*PPD-Adobe: "4.3"
+*%
+*%  Copyright CANON INC. 2013
+*%  CUPS printer driver for Canon printer devices
+*%
+
+*FormatVersion: "4.3"
+*FileVersion: "1.1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "CNPZNLBP6230ZN.PPD"
+*Manufacturer: "Canon"
+*Product: "(lbp6230/6240 z)"
+*cupsVersion: 1.1
+*cupsManualCopies: False
+*cupsModelNumber: 9020
+*cupsFilter: "application/pdf 0 /Library/Printers/Canon/CUPS_SFP/Bins/capdftopdl"
+*cupsFilter: "application/vnd.cups-command 33 /Library/Printers/Canon/CUPS_SFP/Bins/commandfilefilter"
+*ModelName: "Canon LBP6230/6240 Z"
+*ShortNickName: "LBP6230/6240 Z"
+*NickName: "Canon LBP6230/6240"
+*PSVersion: "(3010.000) 550"
+*PSVersion: "(3010.000) 651"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "71"
+*LandscapeOrientation: Plus90
+*VariablePaperSize: False
+*TTRasterizer: Type42
+
+*%CNPrintLang: UFR2
+*CNDriverRootPath: "/Library/Printers/Canon/CUPS_SFP"
+*CNPDLType: "BDL"
+
+*CN_PDL_SLC_FI_PB_HHA: "4,2,8,4,0,-1,80"
+*CN_PDL_SLC_FI_PB_HHB: "8,4,3,1,2,0,80"
+
+*CNOptCalibType: "4"
+*CNPrinterName: "Canon LBP6230/6240"
+*CNPrtColorSpace: "K"
+*CNHostRotation: "True"
+*CNHTPattern2: "442"
+*CN_PDL_Version: "4096"
+*CN_PDL_CustomVersion: "4240"
+*CN_PDL_Boundary: "32"
+*CN_PDL_ImageMode: "SLIM"
+*CN_PDL_TopLineRetouch: "16"
+*CN_PDL_BottomLineRetouch: "16"
+*CN_PDL_ContinuousLineRetouch: "16"
+*CN_PDL_Retouch_Mode1: "4654"
+*CN_PDL_OPAL_BDLSetPaperSource: "1"
+*CNFilterCommunicationMode: "Direct"
+*CNBidiModeIP: "Uni_Di"
+*CNBidiModeUSB: "Uni_Di"
+*CNInfo_CalibrationType: "4"
+*CN_AS_PDFInterpreter: "/Libs/libxpi_pdfrip.dylib"
+*CN_AS_ColorUDI: "/Libs/libudi_colorudi.dylib"
+*CN_AS_RIP: "/Libs/libudi_orca.dylib"
+*CN_AS_NAVY: "/Libs/libudi_bdlwriter.dylib"
+*CN_AS_NAVYPDL: "/Libs/libudi_bdlwriter_Vector.dylib"
+*CN_AS_NAVYRST: "/Libs/libudi_bdlwriter_Raster.dylib"
+*CN_AS_Coral: "/Libs/libcoral.dylib"
+*CN_AS_CMATCH: "/Libs/ColorGearCMMC.cmm"
+*CN_AS_ColorTrans: "/Libs/libcaewcm.dylib"
+*CN_AS_Recipe: "/Recipe/CNPZNLBP6230ZN.rcp"
+*CN_AS_Encoding_UTF-8: "True"
+*CN_Prot_CommonFlag: "120,140,160,220,280"
+*CN_Prot_JobScriptFlag: "120"
+*CN_Prot_BinderScriptFlag: "100,139,140,261"
+*CN_Prot_DocumentScriptFlag: "300,360"
+*CN_Prot_CJLScriptFlag: "100,101,122,190"
+
+*APDialogExtension: "/Library/Printers/Canon/CUPS_SFP/PDEs/BasicSettingsPDE.plugin"
+*APDialogExtension: "/Library/Printers/Canon/CUPS_SFP/PDEs/AdvancedSettingsPDE.plugin"
+
+*APPrinterUtilityPath: "/Library/Printers/Canon/CUPS_SFP/Utilities/StatusMonitor.app"
+*APAutoSetupTool: "/Library/Printers/Canon/CUPS_SFP/Utilities/autoSetupTool.app/Contents/MacOS/autoSetupTool"
+*APPrinterIconPath: "/Library/Printers/Canon/CUPS_SFP/Icons/LO-N2/Printer.icns"
+
+*CNInfo_AnalyzeLibPath: "/Library/Printers/Canon/CUPS_SFP/Libs/libinfo_analyze.dylib"
+*CNInfo_CUPSCommLibPath: "/Library/Printers/Canon/CUPS_SFP/Libs/libCUPS_Communicator.dylib"
+
+*CNAnlz_DriverName: "LO-82"
+
+*OpenUI *PageSize/Page Size: PickOne
+*DefaultPageSize: A5
+*PageSize Letter/Letter: "<</PageSize[612 792]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize Legal/Legal: "<</PageSize[612 1008]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A5/A5: "<</PageSize[420 595]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A4/A4: "<</PageSize[595 842]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion: PickOne
+*DefaultPageRegion: A5
+*PageRegion Letter/Letter: "<</PageSize[612 792]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion Legal/Legal: "<</PageSize[612 1008]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A5/A5: "<</PageRegion[420 595]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A4/A4: "<</PageSize[595 842]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: A5
+*ImageableArea Letter/Letter: "14.173 14.173 597.827 777.827"
+*ImageableArea Legal/Legal: "14.173 14.173 597.827 993.827"
+*ImageableArea A5/A5: "14.173 14.173 405.827 580.827"
+*ImageableArea A4/A4: "14.173 14.173 580.827 827.827"
+
+*DefaultPaperDimension: A5
+*PaperDimension Letter/Letter: "612 792"
+*PaperDimension Legal/Legal: "612 1008"
+*PaperDimension A5/A5: "420 595"
+*PaperDimension A4/A4: "595 842"
+
+*CustomPageSize True: "pop pop pop <</PageSize [5 -2 roll] /ImagingBBox null
+ /DeferredMediaSelection true /Policies <</PageSize 2>> >> setpagedevice"
+*End
+
+*ParamCustomPageSize Width: 1 points 216 612.283
+*ParamCustomPageSize Height: 2 points 360 1009.133
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+*MaxMediaWidth: "612.283"
+*MaxMediaHeight: "1009.133"
+*CenterRegistered: False
+*HWMargins: 14.173 14.173 14.173 14.173
+
+*OpenUI *Collate/Collated: Boolean
+*DefaultCollate: True
+*Collate True/On: "<<>>setpagedevice"
+*CloseUI: *Collate
+
+*OpenUI *Duplex/Two-Sided: PickOne
+*DefaultDuplex: None
+*Duplex None/Off: "<< >>setpagedevice"
+*Duplex DuplexNoTumble/Long-Edge binding: "<< >>setpagedevice"
+*Duplex DuplexTumble/Short-Edge binding: "<< >>setpagedevice"
+*CloseUI: *Duplex
+
+*OpenUI *CNSpecialPrintAdjustmentA/Special Print Adjustment A: PickOne
+*DefaultCNSpecialPrintAdjustmentA: Mode1
+*CNSpecialPrintAdjustmentA Mode1/Mode 1: "<< >>setpagedevice"
+*CloseUI: *CNSpecialPrintAdjustmentA
+
+*OpenUI *CNDetectPaperSize/Detect Paper Size: Boolean
+*DefaultCNDetectPaperSize: False
+*CNDetectPaperSize False/False: "<< >>setpagedevice"
+*CloseUI: *CNDetectPaperSize
+
+*OpenUI *Resolution/Quality: PickOne
+*DefaultResolution: 600
+*Resolution 600/600 dpi: "<</HWResolution[600 600]>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenUI *CNGradation/Gradation: PickOne
+*DefaultCNGradation: High1
+*CNGradation High1/High 1: "<< >>setpagedevice"
+*CloseUI: *CNGradation
+
+*OpenUI *CNHalftone/Halftones: PickOne
+*DefaultCNHalftone: pattern2
+*CNHalftone pattern2/Pattern 2: "<< >>setpagedevice"
+*CloseUI: *CNHalftone
+
+*OpenUI *CNJobExecMode/Job Processing: PickOne
+*DefaultCNJobExecMode: print
+*CNJobExecMode print/Print: "<< >>setpagedevice"
+*CloseUI: *CNJobExecMode
+
+*%CNJobAccount: False
+*%CNSecuredPrint: False
+*%CNMailBox: False
+*%CNInputSelect: False
+*%CNDisableJobAccountingBW: False
+*CNShiftStartPrintPosType: "0"
+*%CNJobNote: False
+*%CNOverlay: False
+
+*CNMaxBoxNum: "99"
+*CNMaxDocStr: "32"
+*CNMaxCopies: "999"
+*CNMaxGutter: "50"
+*CNListIDMediaType: "47"
+*CNTblInputSlot: "8"
+
+*%CNUIConfFlag: "0"
+
+*UIConstraints: *PageSize Custom *Duplex DuplexNoTumble
+*UIConstraints: *PageSize Custom *Duplex DuplexTumble
+
+*%CNUIValue: *CNPDEBsWName(Bs11m):False
+*%CNUIValue: *CNPDEAsWName(As11m):False
+
+*%CNUIValue: *CNTargetCountry(EU):False
+
+*%CNUIValue: *CNHalftoneType(2):False
+
+*%CNUIValue: *CNHelpName(/Library/Printers/Canon/CUPS_SFP/Manual/CanonSFPHelp.help):False
+*%CNUIValue: *CNHelpAppleTitle(Canon SFP Printer Driver Help):False
+*%CNUIValue: *CNHelpBsPath(print/basic.html):False
+*%CNUIValue: *CNHelpInPath(print/paper_source.html):False
+*%CNUIValue: *CNHelpAsPath(print/advanced.html):False
+
+*%CNUIValue: *EnableCNOffsetNum(False):False
+*%CNUIValue: *EnableCNTabShift(False):False
+*%CNUIValue: *EnableCNInsertTabShift(False):False
+*%CNUIValue: *CNJobAccountMaxIDLen(8):False
+*%CNUIValue: *CNDisableColorOHPPrint_Basic(False):False
+*%CNUIValue: *CNQualityInAdvancedSettings(True):False
+*%CNUIValue: *CNTonerSavingChg(1):False
+
+*%CNUIValue: *CNEnableMediaBrand(False):False
+*%CNUIValue: *CNCUNonSupportFeederRate(True):False
+*%CNUIValue: *CNCUNonSupportPaperType(False):False
+*%CNUIValue: *CNCUNonSupportPaperName(True):False
+*%CNUIValue: *CNCUNonSupportMediumLinger(False):False
+*%CNUIValue: *CNGPTypeMailBox(False):False
+*%CNUIValue: *CNIsPODPrinter(False):False
+
+*%CNUIValue: *CNSUIOptionMenu(126):False
+*%CNUIValue: *CNSUIUtilMenu(48):False
+*%CNUIValue: *CNSUIDevMenu(350):False
+*%CNUIValue: *CNSUIJobMenu(7):False
+*%CNUIValue: *CNSUIModelName(LBP6230):False
+*%CNUIValue: *CNSUIColorDevice(False):False
+*%CNUIValue: *CNSUIMainwindow(MainWindow2):False
+*%CNUIValue: *CNSUICountrySelectDlg(CountrySelect_dialog1):False
+*%CNUIValue: *CNSUIJobStateDlg(JobState_dialog1):False
+*%CNUIValue: *CNSUICounterDlg(Counter_dialog3):False
+*%CNUIValue: *CNSUIWLanStateDlg(WLanState_dialog1):False
+*%CNUIValue: *CNSUIJobCancelDlg(JobCancelSetting_dialog1):False
+*%CNUIValue: *CNSUIWifiInvDlg(WifiInvalidSetting_dialog1):False
+*%CNUIValue: *CNSUISleepDlg(SleepSetting_dialog1):False
+*%CNUIValue: *CNSUIAutoShutDlg(AutoShutdownSetting_dialog1):False
+*%CNUIValue: *CNSUIWarnSetDlg(WarnSetting_dialog2):False
+*%CNUIValue: *CNSUIAssistDlg(AssistSetting_dialog3):False
+*%CNUIValue: *CNSUISrvModeDlg(SrvMode_dialog2):False
+*%CNUIValue: *CNSUISpecialPrintDlg(SpecialPrintSetting_dialog1):False
+*%CNUIValue: *CNSUISleepSetting(1,5,10,15,30,60,90,120,150,180):False
+*%CNUIValue: *CNSUIAutoShutSetting(1,2,3,4,5,6,7,8):False
+*%CNUIValue: *CNSUIPurchaseConsumablesIDList(100043):False
+*%CNUIValue: *CNSUIPurchaseConsumablesArea(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44):False
+*%CNUIValue: *CNSUIPurchaseConsumablesDeviceName(LBP6230):False
+*%CNUIValue: *CNSUICounterIDList(110022,110082):False
+*%CNUIValue: *CNSUICounterTotalPageIDList(110022):False
+*%CNUIValue: *CNSUICleaningOperationID(2):False
+*%CNUIValue: *CNSUIWarnSetIDList(1142):False
+*%CNUIValue: *CNSUIAssistIDList(132,1122,662):False
+*%CNUIValue: *CNSUICommNumber(60000):False
+*%CNUIValue: *CNSUICfgPosXLevel(15,25,35,120):False
+*%CNUIValue: *CNSUICfgBodyFontSize(8):False
+*%CNUIValue: *CNSUICfgPitchSize(10):False
+*%CNUIValue: *CNSUICfgPrintList(CfgDevices,CfgCommon,CfgEther,CfgWLAN,CfgUSB,CfgCounter):False
+*%CNUIValue: *CNSUICfgDevices(CfgJobCancel,CfgWiFi,CfgSleep,CfgAutoShut,CfgWarn2Disp,CfgAssistPrint,CfgSpecialPrint,CfgPrinterDateTime):False
+*%CNUIValue: *CNSUICfgJobCancel(CfgJobCancelEnable):False
+*%CNUIValue: *CNSUICfgWiFi(CfgWiFiEnable):False
+*%CNUIValue: *CNSUICfgSleep(CfgSleepEnable,CfgSleepTime):False
+*%CNUIValue: *CNSUICfgAutoShut(CfgAutoShutEnable,CfgAutoShutTime):False
+*%CNUIValue: *CNSUICfgWarn2Disp(CfgWarn2DispToner):False
+*%CNUIValue: *CNSUICfgAssistPrint(CfgCurlCorrection,CfgQuiet,CfgRestrainTonerScattered):False
+*%CNUIValue: *CNSUICfgSpecialPrint(CfgSpecialPrintMode):False
+*%CNUIValue: *CNSUICfgCommon(CfgProductName,CfgPrinterName,CfgDevicePath,CfgMainVer,CfgBootVer,CfgLangVer,CfgDCONVer,CfgDrvVer,CfgDest,CfgSerialNum):False
+*%CNUIValue: *CNSUICfgEther(CfgEtherMAC):False
+*%CNUIValue: *CNSUICfgWLAN(CfgWLANMAC):False
+*%CNUIValue: *CNSUICfgUSB(CfgVenderID,CfgProductID,CfgUSBSerialNum):False
+*%CNUIValue: *CNSUICfgTotalPages(CfgBWPages):False
+*%CNUIValue: *CNSUICfgCounter(CfgCounterDate,CfgTotalPages,CfgDuplexPages):False
+
+*%
+*% End of PPD file.
+*%
+
+*cupsLanguages: "de es fr it ja"
+
+*de.Translation PageSize/Page Size: ""
+*de.PageSize Letter/Letter: ""
+*de.PageSize Legal/US Lang: ""
+*de.PageSize A4/A4: ""
+*de.Translation PageRegion/Page Region: ""
+*de.PageRegion Letter/Letter: ""
+*de.PageRegion Legal/US Lang: ""
+*de.PageRegion A4/A4: ""
+*de.Translation Collate/Collated: ""
+*de.Collate True/On: ""
+*de.Translation Duplex/Two-Sided: ""
+*de.Duplex None/Off: ""
+*de.Duplex DuplexNoTumble/Long-Edge binding: ""
+*de.Duplex DuplexTumble/Short-Edge binding: ""
+*de.Translation CNSpecialPrintAdjustmentA/Special Print Adjustment A: ""
+*de.CNSpecialPrintAdjustmentA Mode1/Mode 1: ""
+*de.Translation CNDetectPaperSize/Detect Paper Size: ""
+*de.CNDetectPaperSize False/False: ""
+*de.Translation Resolution/Quality: ""
+*de.Resolution 600/600 dpi: ""
+*de.Translation CNGradation/Gradation: ""
+*de.CNGradation High1/High 1: ""
+*de.Translation CNHalftone/Halftones: ""
+*de.CNHalftone pattern2/Pattern 2: ""
+*de.Translation CNJobExecMode/Job Processing: ""
+*de.CNJobExecMode print/Print: ""
+
+*es.Translation PageSize/Page Size: ""
+*es.PageSize Letter/Carta US: ""
+*es.PageSize Legal/Legal: ""
+*es.PageSize A4/A4: ""
+*es.Translation PageRegion/Page Region: ""
+*es.PageRegion Letter/Carta US: ""
+*es.PageRegion Legal/Legal: ""
+*es.PageRegion A4/A4: ""
+*es.Translation Collate/Collated: ""
+*es.Collate True/On: ""
+*es.Translation Duplex/Two-Sided: ""
+*es.Duplex None/Off: ""
+*es.Duplex DuplexNoTumble/Long-Edge binding: ""
+*es.Duplex DuplexTumble/Short-Edge binding: ""
+*es.Translation CNSpecialPrintAdjustmentA/Special Print Adjustment A: ""
+*es.CNSpecialPrintAdjustmentA Mode1/Mode 1: ""
+*es.Translation CNDetectPaperSize/Detect Paper Size: ""
+*es.CNDetectPaperSize False/False: ""
+*es.Translation Resolution/Quality: ""
+*es.Resolution 600/600 dpi: ""
+*es.Translation CNGradation/Gradation: ""
+*es.CNGradation High1/High 1: ""
+*es.Translation CNHalftone/Halftones: ""
+*es.CNHalftone pattern2/Pattern 2: ""
+*es.Translation CNJobExecMode/Job Processing: ""
+*es.CNJobExecMode print/Print: ""
+
+*fr.Translation PageSize/Page Size: ""
+*fr.PageSize Letter/Lettre: ""
+*fr.PageSize Legal/Légal US: ""
+*fr.PageSize A4/A4: ""
+*fr.Translation PageRegion/Page Region: ""
+*fr.PageRegion Letter/Lettre: ""
+*fr.PageRegion Legal/Légal US: ""
+*fr.PageRegion A4/A4: ""
+*fr.Translation Collate/Collated: ""
+*fr.Collate True/On: ""
+*fr.Translation Duplex/Two-Sided: ""
+*fr.Duplex None/Off: ""
+*fr.Duplex DuplexNoTumble/Long-Edge binding: ""
+*fr.Duplex DuplexTumble/Short-Edge binding: ""
+*fr.Translation CNSpecialPrintAdjustmentA/Special Print Adjustment A: ""
+*fr.CNSpecialPrintAdjustmentA Mode1/Mode 1: ""
+*fr.Translation CNDetectPaperSize/Detect Paper Size: ""
+*fr.CNDetectPaperSize False/False: ""
+*fr.Translation Resolution/Quality: ""
+*fr.Resolution 600/600 dpi: ""
+*fr.Translation CNGradation/Gradation: ""
+*fr.CNGradation High1/High 1: ""
+*fr.Translation CNHalftone/Halftones: ""
+*fr.CNHalftone pattern2/Pattern 2: ""
+*fr.Translation CNJobExecMode/Job Processing: ""
+*fr.CNJobExecMode print/Print: ""
+
+*it.Translation PageSize/Page Size: ""
+*it.PageSize Letter/Lettera USA: ""
+*it.PageSize Legal/Legale USA: ""
+*it.PageSize A4/A4: ""
+*it.Translation PageRegion/Page Region: ""
+*it.PageRegion Letter/Lettera USA: ""
+*it.PageRegion Legal/Legale USA: ""
+*it.PageRegion A4/A4: ""
+*it.Translation Collate/Collated: ""
+*it.Collate True/On: ""
+*it.Translation Duplex/Two-Sided: ""
+*it.Duplex None/Off: ""
+*it.Duplex DuplexNoTumble/Long-Edge binding: ""
+*it.Duplex DuplexTumble/Short-Edge binding: ""
+*it.Translation CNSpecialPrintAdjustmentA/Special Print Adjustment A: ""
+*it.CNSpecialPrintAdjustmentA Mode1/Mode 1: ""
+*it.Translation CNDetectPaperSize/Detect Paper Size: ""
+*it.CNDetectPaperSize False/False: ""
+*it.Translation Resolution/Quality: ""
+*it.Resolution 600/600 dpi: ""
+*it.Translation CNGradation/Gradation: ""
+*it.CNGradation High1/High 1: ""
+*it.Translation CNHalftone/Halftones: ""
+*it.CNHalftone pattern2/Pattern 2: ""
+*it.Translation CNJobExecMode/Job Processing: ""
+*it.CNJobExecMode print/Print: ""
+
+*ja.Translation PageSize/Page Size: ""
+*ja.PageSize Letter/レター: ""
+*ja.PageSize Legal/リーガル: ""
+*ja.PageSize A4/A4: ""
+*ja.Translation PageRegion/Page Region: ""
+*ja.PageRegion Letter/レター: ""
+*ja.PageRegion Legal/リーガル: ""
+*ja.PageRegion A4/A4: ""
+*ja.Translation Collate/丁合い: ""
+*ja.Collate True/する: ""
+*ja.Translation Duplex/両面: ""
+*ja.Duplex None/切: ""
+*ja.Duplex DuplexNoTumble/長辺とじ: ""
+*ja.Duplex DuplexTumble/短辺とじ: ""
+*ja.Translation CNSpecialPrintAdjustmentA/特殊印字モードA : ""
+*ja.CNSpecialPrintAdjustmentA Mode1/モード1: ""
+*ja.Translation CNDetectPaperSize/用紙サイズのチェックを行う: ""
+*ja.CNDetectPaperSize False/しない: ""
+*ja.Translation Resolution/品質 : ""
+*ja.Resolution 600/ファイン(600 dpi): ""
+*ja.Translation CNGradation/階調: ""
+*ja.CNGradation High1/高階調1: ""
+*ja.Translation CNHalftone/モノクロ中間調: ""
+*ja.CNHalftone pattern2/パターン2: ""
+*ja.Translation CNJobExecMode/ジョブの処理方法: ""
+*ja.CNJobExecMode print/印刷: ""

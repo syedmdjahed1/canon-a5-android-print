@@ -1,0 +1,861 @@
+*PPD-Adobe: "4.3"
+*%
+*%  Copyright CANON INC. 2013
+*%  CUPS printer driver for Canon printer devices
+*%
+
+*FormatVersion: "4.3"
+*FileVersion: "10.3.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "CNPZUIR2020ZU.PPD"
+*Manufacturer: "Canon"
+*Product: "(ir2020 z)"
+*cupsVersion: 1.1
+*cupsManualCopies: False
+*cupsModelNumber: 6600
+*cupsFilter: "application/pdf 0 /Library/Printers/Canon/CUPS_Printer/Bins/capdftopdl"
+*cupsFilter: "application/vnd.cups-command 33 /Library/Printers/Canon/CUPS_Printer/Bins/commandfilefilter"
+*ModelName: "Canon iR2020 Z"
+*ShortNickName: "iR2020 Z"
+*NickName: "Canon iR2020"
+*PSVersion: "(3010.000) 550"
+*PSVersion: "(3010.000) 651"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "71"
+*LandscapeOrientation: Plus90
+*VariablePaperSize: False
+*TTRasterizer: Type42
+
+*%CNPrintLang: UFR2
+*CNDriverRootPath: "/Library/Printers/Canon/CUPS_Printer"
+*CNPDLType: "BDL"
+
+*CN_PdlWrapper_ProtocolPath: "/Libs/libcanon_cpca.dylib"
+
+*CN_Prot_CommonFlag: "141,160,220,280,300"
+*CN_Prot_JobScriptFlag: "100,120,220"
+*CN_Prot_BinderScriptFlag: "100,139,140,261"
+*CN_Prot_DocumentScriptFlag: "300"
+*CN_Prot_CJLScriptFlag: "100"
+*CN_Prot_InputTray: "Manual:7,Cas1:101,Cas2:121,Cas3:122,Cas4:123"
+
+*CN_PDL_SLC_FI_PA: "2,1,1,1,0,-5,80"
+*CN_PDL_SLC_FI_PB: "3,6,1,1,0,-6,80"
+*CN_PDL_SLC_FI_SL: "5,3,1,1,0,-5,80"
+*CN_PDL_SLC_SF_PA: "2,8,1,1,0,-2,80"
+*CN_PDL_SLC_SF_PB: "3,6,1,1,0,-3,80"
+*CN_PDL_SLC_SF_SL: "1,7,1,1,0,-8,80"
+
+*CNPrinterName: "Canon iR2020 UFRII LT"
+*CNNotChangeDuplex: "True"
+*CNPrtColorSpace: "K"
+*CNFeedDirection: "Letter:3"
+*CNFeedDirection: "Letter_MAX:3"
+*CNFeedDirection: "Executive:3"
+*CNFeedDirection: "Executive_MAX:3"
+*CNFeedDirection: "A5:3"
+*CNFeedDirection: "A5_MAX:3"
+*CNFeedDirection: "B5:3"
+*CNFeedDirection: "B5_MAX:3"
+*CNFeedDirection: "A4:3"
+*CNFeedDirection: "A4_MAX:3"
+*CNFeedDirection: "dbl_postcard:3"
+*CNFeedDirection: "dbl_postcard_MAX:3"
+*CNFeedDirection: "4x_postcard:3"
+*CNFeedDirection: "4x_postcard_MAX:3"
+*CNFeedDirection: "A_Letter:3"
+*CNFeedDirection: "A_Letter_MAX:3"
+*CNFeedDirection: "G_Letter:3"
+*CNFeedDirection: "G_Letter_MAX:3"
+*CNFeedDirection: "K_Legal:3"
+*CNFeedDirection: "K_Legal_MAX:3"
+*CNFeedDirection: "K16:3"
+*CNFeedDirection: "K16_MAX:3"
+*CNFeedDirection: "A4+:3"
+*CNFeedDirection: "A4+MAX:3"
+*CNFeedDirection: "Letter+:3"
+*CNFeedDirection: "Letter+MAX:3"
+*CNLandRotation: "3:TRUE"
+*CNHTPattern1: "444"
+*CN_PDL_Version: "4096"
+*CN_PDL_CustomVersion: "4179"
+*CN_PDL_Boundary: "32"
+*CN_PDL_ImageMode: "SLIM"
+*CN_PDL_OPAL_BDLSetPaperSource: "1"
+*CNCommSoftResetForEachJobWithUSB: "True"
+*CNBidiModeIP: "Bi_Di"
+*CNBidiModeUSB: "Uni_Di"
+*CN_AS_PDFInterpreter: "/Libs/libxpi_pdfrip.dylib"
+*CN_AS_ColorUDI: "/Libs/libudi_colorudi.dylib"
+*CN_AS_RIP: "/Libs/libudi_orca.dylib"
+*CN_AS_NAVY: "/Libs/libudi_bdlwriter.dylib"
+*CN_AS_NAVYPDL: "/Libs/libudi_bdlwriter_Vector.dylib"
+*CN_AS_NAVYRST: "/Libs/libudi_bdlwriter_Raster.dylib"
+*CN_AS_Coral: "/Libs/libcoral.dylib"
+*CN_AS_CMATCH: "/Libs/ColorGearCMMC.cmm"
+*CN_AS_ColorTrans: "/Libs/libcaewcm.dylib"
+*CN_AS_Recipe: "/Recipe/CNPZUIR2020ZU.rcp"
+*CN_AS_GenericUIDevice: "True"
+
+*APDialogExtension: "/Library/Printers/Canon/CUPS_Printer/PDEs/FinishingPDE.plugin"
+*APDialogExtension: "/Library/Printers/Canon/CUPS_Printer/PDEs/PaperSourcePDE.plugin"
+*APDialogExtension: "/Library/Printers/Canon/CUPS_Printer/PDEs/QualityPDE.plugin"
+*APDialogExtension: "/Library/Printers/Canon/CUPS_Printer/PDEs/SpecialFeaturesPDE.plugin"
+
+*APPrinterUtilityPath: "/Library/Printers/Canon/CUPS_Printer/Utilities/Canon Office Printer Utility.app"
+*APPrinterIconPath: "/Library/Printers/Canon/CUPS_Printer/Icons/Printer.icns"
+*APAutoSetupTool: "/Library/Printers/Canon/CUPS_Printer/Utilities/autoSetupTool.app/Contents/MacOS/autoSetupTool"
+
+*CNInfo_AnalyzeLibPath: "/Library/Printers/Canon/CUPS_Printer/Libs/libinfo_analyze.dylib"
+*CNInfo_CUPSCommLibPath: "/Library/Printers/Canon/CUPS_Printer/Libs/libCUPS_Communicator.dylib"
+
+*OpenGroup: InstallableOptions/Attached Options
+
+*OpenUI *CNSrcOption/Number of Drawers: PickOne
+*DefaultCNSrcOption: OptCas1
+*CNSrcOption OptCas1/1: ""
+*CNSrcOption OptCas2/2: ""
+*CNSrcOption OptCas3/3: ""
+*CNSrcOption OptCas4/4: ""
+*CloseUI: *CNSrcOption
+
+*OpenUI *CNDupUnit/2-sided Printing: Boolean
+*DefaultCNDupUnit: True
+*CNDupUnit False/Off: ""
+*CNDupUnit True/On: ""
+*CloseUI: *CNDupUnit
+
+*OpenUI *CNOptionStaple/Staple: Boolean
+*DefaultCNOptionStaple: True
+*CNOptionStaple False/Off: ""
+*CNOptionStaple True/On: ""
+*CloseUI: *CNOptionStaple
+
+*OpenUI *CNUseJobAccount/Department ID Management: Boolean
+*DefaultCNUseJobAccount: True
+*CNUseJobAccount False/Off: ""
+*CNUseJobAccount True/On: ""
+*CloseUI: *CNUseJobAccount
+
+*CloseGroup: InstallableOptions
+
+*OpenUI *PageSize/Page Size: PickOne
+*DefaultPageSize: A5
+*PageSize Letter/Letter: "<</PageSize[612 792]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize 11x17/11x17: "<</PageSize[792 1224]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize Legal/Legal: "<</PageSize[612 1008]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A5/A5: "<</PageSize[420 595]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A4/A4: "<</PageSize[595 842]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize B4/B4: "<</PageSize[729 1032]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A3/A3: "<</PageSize[842 1191]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion: PickOne
+*DefaultPageRegion: A5
+*PageRegion Letter/Letter: "<</PageRegion[612 792]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion 11x17/11x17: "<</PageRegion[792 1224]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion Legal/Legal: "<</PageRegion[612 1008]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A5/A5: "<</PageRegion[420 595]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A4/A4: "<</PageRegion[595 842]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion B4/B4: "<</PageRegion[729 1032]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A3/A3: "<</PageRegion[842 1191]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: A5
+*ImageableArea Letter/Letter: "14.173 14.173 597.827 777.827"
+*ImageableArea 11x17/11x17: "14.173 14.173 777.827 1209.827"
+*ImageableArea Legal/Legal: "14.173 14.173 597.827 993.827"
+*ImageableArea A5/A5: "14.173 14.173 405.827 580.827"
+*ImageableArea A4/A4: "14.173 14.173 580.827 827.827"
+*ImageableArea B4/B4: "14.173 14.173 714.827 1017.827"
+*ImageableArea A3/A3: "14.173 14.173 827.827 1176.827"
+
+*DefaultPaperDimension: A5
+*PaperDimension Letter/Letter: "612 792"
+*PaperDimension 11x17/11x17: "792 1224"
+*PaperDimension Legal/Legal: "612 1008"
+*PaperDimension A5/A5: "420 595"
+*PaperDimension A4/A4: "595 842"
+*PaperDimension B4/B4: "729 1032"
+*PaperDimension A3/A3: "842 1191"
+
+*CustomPageSize True: "pop pop pop <</PageSize [5 -2 roll] /ImagingBBox null
+ /DeferredMediaSelection true /Policies <</PageSize 2>> >> setpagedevice"
+*End
+
+*ParamCustomPageSize Width: 1 points 279.000 841.890
+*ParamCustomPageSize Height: 2 points 540.000 1224.000
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+*MaxMediaWidth: "841.890"
+*MaxMediaHeight: "1224.000"
+*CenterRegistered: False
+*HWMargins: 14.173 14.173 14.173 14.173
+
+*OpenUI *Collate/Finishing: Boolean
+*DefaultCollate: True
+*Collate True/Collate : "<<>>setpagedevice"
+*CloseUI: *Collate
+
+*OpenUI *CNDuplex/Print Style: PickOne
+*DefaultCNDuplex: None
+*CNDuplex None/1-sided Printing: "<< >>setpagedevice"
+*CNDuplex DuplexFront/2-sided Printing: "<< >>setpagedevice"
+*CloseUI: *CNDuplex
+
+*OpenUI *BindEdge/Binding Location: PickOne
+*DefaultBindEdge: Left
+*BindEdge Left/Long Edge(Left): "<< >>setpagedevice"
+*BindEdge Top/Short Edge(Top): "<< >>setpagedevice"
+*CloseUI: *BindEdge
+
+*OpenUI *CNStaple/Staple: Boolean
+*DefaultCNStaple: False
+*CNStaple False/False: "<<>>setpagedevice"
+*CNStaple True/True: "<<>>setpagedevice"
+*CloseUI: *CNStaple
+
+*OpenUI *StapleLocation/StapleLocation: PickOne
+*DefaultStapleLocation: TopLeft
+*StapleLocation TopLeft/Upper Left[Single]: "<<>>setpagedevice"
+*CloseUI: *StapleLocation
+
+*OpenUI *InputSlot/Paper Source: PickOne
+*DefaultInputSlot: Auto
+*InputSlot Auto/Auto: "<<>>setpagedevice"
+*InputSlot Manual/Stack Bypass: "<<>>setpagedevice"
+*CloseUI: *InputSlot
+
+*OpenUI *Resolution/Quality: PickOne
+*DefaultResolution: 600
+*Resolution 600/600 dpi: "<</HWResolution[600 600]>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenUI *CNGradation/Gradation: PickOne
+*DefaultCNGradation: Normal
+*CNGradation Normal/Normal: "<< >>setpagedevice"
+*CloseUI: *CNGradation
+
+*OpenUI *CNHalftone/Halftones: PickOne
+*DefaultCNHalftone: pattern1
+*CNHalftone pattern1/Pattern 1: "<< >>setpagedevice"
+*CloseUI: *CNHalftone
+
+*OpenUI *CNJobExecMode/Job Processing: PickOne
+*DefaultCNJobExecMode: print
+*CNJobExecMode print/Print: "<< >>setpagedevice"
+*CloseUI: *CNJobExecMode
+
+*OpenUI *CNPdeUseJobAccount/Job Accounting: Boolean
+*DefaultCNPdeUseJobAccount: False
+*CNPdeUseJobAccount True/True: ""
+*CNPdeUseJobAccount False/False: ""
+*CloseUI: *CNPdeUseJobAccount
+
+*OpenUI *CNAuthenticate/Confirm ID/Password when Printing: Boolean
+*DefaultCNAuthenticate: True
+*CNAuthenticate True/True: "<< >>setpagedevice"
+*CNAuthenticate False/False: "<< >>setpagedevice"
+*CloseUI: *CNAuthenticate
+
+*%CNJobAccount: True
+*%CNSecuredPrint: False
+*%CNMailBox: False
+*%CNInputSelect: False
+*%CNDisableJobAccountingBW: False
+*CNShiftStartPrintPosType: "0"
+*%CNJobNote: False
+*%CNOverlay: False
+
+*CNMaxBoxNum: "99"
+*CNMaxDocStr: "32"
+*CNMaxCopies: "9999"
+*CNMaxGutter: "50"
+*CNListIDMediaType: "1"
+*CNTblInputSlot: "7"
+
+*%CNUIConfFlag: "0"
+
+*%CNUIConflict: *CNDupUnit(False):*CNDuplex(DuplexFront)
+
+*%CNUIConflict: *CNStaple(False):*StapleLocation(###)
+
+*%CNUIConflict: *CNOptionStaple(False):*CNStaple(True)
+
+*%CNUIConflict: *CNOptionStaple(False):*StapleLocation(###)
+
+*%CNUIConflict: *PageSize(Custom):*CNDuplex(DuplexFront)
+
+*%CNUIConflict: *PageSize(Custom):*CNStaple(True)
+
+*%CNUIConflict: *PageSize(11x17):*StapleLocation(TopLeft)
+*%CNUIConflict: *PageSize(Legal):*StapleLocation(TopLeft)
+*%CNUIConflict: *PageSize(B4):*StapleLocation(TopLeft)
+*%CNUIConflict: *PageSize(A3):*StapleLocation(TopLeft)
+
+*%CNUIValue: *CNPDEFnWName(Fn03):False
+*%CNUIValue: *CNPDEGuStWName(GuSt01):False
+*%CNUIValue: *CNPDEFnDe2WName(FnDe13-2):False
+
+*%CNUIValue: *CNPDEInWName(In09):False
+
+*%CNUIValue: *CNPDEQaWName(Qa18):False
+*%CNUIValue: *CNPDECoStWNameHideMatching(CoSt02):False
+
+*%CNUIValue: *CNPDEAdWName(Ad03bm):False
+*%CNUIValue: *CNPDEJaWName(Ja01b):False
+
+*%CNUIValue: *CNDrName(Office):False
+*%CNUIValue: *CNTargetCountry(EU):False
+
+*%CNUIValue: *CNHelpName(/Library/Printers/Canon/CUPS_Printer/Manual/CanonHelp.help):False
+*%CNUIValue: *CNHelpAppleTitle(Canon Printer Driver Help):False
+*%CNUIValue: *CNHelpFnPath(print/5100_finishing.html):False
+*%CNUIValue: *CNHelpInPath(print/5200_papersource.html):False
+*%CNUIValue: *CNHelpQaPath(print/5300_quality.html):False
+*%CNUIValue: *CNHelpAdPath(print/5400_special.html):False
+
+*%CNUIValue: *CNJobAccountMaxIDLen(8):False
+*%CNUIValue: *CNIsGenericPrinter(True):False
+
+*%
+*% End of PPD file.
+*%
+
+*cupsLanguages: "de es fr it ja ko nl zh_CN zh_TW"
+
+*de.Translation CNSrcOption/Anzahl der Einzüge: ""
+*de.CNSrcOption OptCas1/1: ""
+*de.CNSrcOption OptCas2/2: ""
+*de.CNSrcOption OptCas3/3: ""
+*de.CNSrcOption OptCas4/4: ""
+*de.Translation CNDupUnit/Doppelseitiger Druck: ""
+*de.CNDupUnit False/Aus: ""
+*de.CNDupUnit True/Ein: ""
+*de.Translation CNOptionStaple/Heften: ""
+*de.CNOptionStaple False/Aus: ""
+*de.CNOptionStaple True/Ein: ""
+*de.Translation CNUseJobAccount/Abteilungs-ID-Verwaltung: ""
+*de.CNUseJobAccount False/Aus: ""
+*de.CNUseJobAccount True/Ein: ""
+*de.Translation PageSize/Page Size: ""
+*de.PageSize Letter/Letter: ""
+*de.PageSize 11x17/11x17: ""
+*de.PageSize Legal/US Lang: ""
+*de.PageSize A4/A4: ""
+*de.PageSize B4/B4: ""
+*de.PageSize A3/A3: ""
+*de.Translation PageRegion/Page Region: ""
+*de.PageRegion Letter/Letter: ""
+*de.PageRegion 11x17/11x17: ""
+*de.PageRegion Legal/US Lang: ""
+*de.PageRegion A4/A4: ""
+*de.PageRegion B4/B4: ""
+*de.PageRegion A3/A3: ""
+*de.Translation Collate/Finishing: ""
+*de.Collate True/Collate : ""
+*de.Translation CNDuplex/Print Style: ""
+*de.CNDuplex None/1-sided Printing: ""
+*de.CNDuplex DuplexFront/2-sided Printing: ""
+*de.Translation BindEdge/Binding Location: ""
+*de.BindEdge Left/Long Edge(Left): ""
+*de.BindEdge Top/Short Edge(Top): ""
+*de.Translation CNStaple/Staple: ""
+*de.CNStaple False/False: ""
+*de.CNStaple True/True: ""
+*de.Translation StapleLocation/StapleLocation: ""
+*de.StapleLocation TopLeft/Upper Left[Single]: ""
+*de.Translation InputSlot/Paper Source: ""
+*de.InputSlot Auto/Auto: ""
+*de.InputSlot Manual/Stack Bypass: ""
+*de.Translation Resolution/Quality: ""
+*de.Resolution 600/600 dpi: ""
+*de.Translation CNGradation/Gradation: ""
+*de.CNGradation Normal/Normal: ""
+*de.Translation CNHalftone/Halftones: ""
+*de.CNHalftone pattern1/Pattern 1: ""
+*de.Translation CNJobExecMode/Job Processing: ""
+*de.CNJobExecMode print/Print: ""
+*de.Translation CNPdeUseJobAccount/Job Accounting: ""
+*de.CNPdeUseJobAccount True/True: ""
+*de.CNPdeUseJobAccount False/False: ""
+*de.Translation CNAuthenticate/Confirm ID/Password when Printing: ""
+*de.CNAuthenticate True/True: ""
+*de.CNAuthenticate False/False: ""
+
+*es.Translation CNSrcOption/Número de cassettes: ""
+*es.CNSrcOption OptCas1/1: ""
+*es.CNSrcOption OptCas2/2: ""
+*es.CNSrcOption OptCas3/3: ""
+*es.CNSrcOption OptCas4/4: ""
+*es.Translation CNDupUnit/Impresión a doble cara: ""
+*es.CNDupUnit False/Desactivado: ""
+*es.CNDupUnit True/Activado: ""
+*es.Translation CNOptionStaple/Grapa: ""
+*es.CNOptionStaple False/Desactivado: ""
+*es.CNOptionStaple True/Activado: ""
+*es.Translation CNUseJobAccount/Administración de ID de dep.: ""
+*es.CNUseJobAccount False/Desactivado: ""
+*es.CNUseJobAccount True/Activado: ""
+*es.Translation PageSize/Page Size: ""
+*es.PageSize Letter/Carta US: ""
+*es.PageSize 11x17/11x17: ""
+*es.PageSize Legal/Legal: ""
+*es.PageSize A4/A4: ""
+*es.PageSize B4/B4: ""
+*es.PageSize A3/A3: ""
+*es.Translation PageRegion/Page Region: ""
+*es.PageRegion Letter/Carta US: ""
+*es.PageRegion 11x17/11x17: ""
+*es.PageRegion Legal/Legal: ""
+*es.PageRegion A4/A4: ""
+*es.PageRegion B4/B4: ""
+*es.PageRegion A3/A3: ""
+*es.Translation Collate/Finishing: ""
+*es.Collate True/Collate : ""
+*es.Translation CNDuplex/Print Style: ""
+*es.CNDuplex None/1-sided Printing: ""
+*es.CNDuplex DuplexFront/2-sided Printing: ""
+*es.Translation BindEdge/Binding Location: ""
+*es.BindEdge Left/Long Edge(Left): ""
+*es.BindEdge Top/Short Edge(Top): ""
+*es.Translation CNStaple/Staple: ""
+*es.CNStaple False/False: ""
+*es.CNStaple True/True: ""
+*es.Translation StapleLocation/StapleLocation: ""
+*es.StapleLocation TopLeft/Upper Left[Single]: ""
+*es.Translation InputSlot/Paper Source: ""
+*es.InputSlot Auto/Auto: ""
+*es.InputSlot Manual/Stack Bypass: ""
+*es.Translation Resolution/Quality: ""
+*es.Resolution 600/600 dpi: ""
+*es.Translation CNGradation/Gradation: ""
+*es.CNGradation Normal/Normal: ""
+*es.Translation CNHalftone/Halftones: ""
+*es.CNHalftone pattern1/Pattern 1: ""
+*es.Translation CNJobExecMode/Job Processing: ""
+*es.CNJobExecMode print/Print: ""
+*es.Translation CNPdeUseJobAccount/Job Accounting: ""
+*es.CNPdeUseJobAccount True/True: ""
+*es.CNPdeUseJobAccount False/False: ""
+*es.Translation CNAuthenticate/Confirm ID/Password when Printing: ""
+*es.CNAuthenticate True/True: ""
+*es.CNAuthenticate False/False: ""
+
+*fr.Translation CNSrcOption/Nombre de cassettes : ""
+*fr.CNSrcOption OptCas1/1: ""
+*fr.CNSrcOption OptCas2/2: ""
+*fr.CNSrcOption OptCas3/3: ""
+*fr.CNSrcOption OptCas4/4: ""
+*fr.Translation CNDupUnit/Impression recto verso: ""
+*fr.CNDupUnit False/Désactivé: ""
+*fr.CNDupUnit True/Activé: ""
+*fr.Translation CNOptionStaple/Agrafer: ""
+*fr.CNOptionStaple False/Désactivé: ""
+*fr.CNOptionStaple True/Activé: ""
+*fr.Translation CNUseJobAccount/Gestion des ID de service: ""
+*fr.CNUseJobAccount False/Désactivé: ""
+*fr.CNUseJobAccount True/Activé: ""
+*fr.Translation PageSize/Page Size: ""
+*fr.PageSize Letter/Lettre: ""
+*fr.PageSize 11x17/11x17: ""
+*fr.PageSize Legal/Légal US: ""
+*fr.PageSize A4/A4: ""
+*fr.PageSize B4/B4: ""
+*fr.PageSize A3/A3: ""
+*fr.Translation PageRegion/Page Region: ""
+*fr.PageRegion Letter/Lettre: ""
+*fr.PageRegion 11x17/11x17: ""
+*fr.PageRegion Legal/Légal US: ""
+*fr.PageRegion A4/A4: ""
+*fr.PageRegion B4/B4: ""
+*fr.PageRegion A3/A3: ""
+*fr.Translation Collate/Finishing: ""
+*fr.Collate True/Collate : ""
+*fr.Translation CNDuplex/Print Style: ""
+*fr.CNDuplex None/1-sided Printing: ""
+*fr.CNDuplex DuplexFront/2-sided Printing: ""
+*fr.Translation BindEdge/Binding Location: ""
+*fr.BindEdge Left/Long Edge(Left): ""
+*fr.BindEdge Top/Short Edge(Top): ""
+*fr.Translation CNStaple/Staple: ""
+*fr.CNStaple False/False: ""
+*fr.CNStaple True/True: ""
+*fr.Translation StapleLocation/StapleLocation: ""
+*fr.StapleLocation TopLeft/Upper Left[Single]: ""
+*fr.Translation InputSlot/Paper Source: ""
+*fr.InputSlot Auto/Auto: ""
+*fr.InputSlot Manual/Stack Bypass: ""
+*fr.Translation Resolution/Quality: ""
+*fr.Resolution 600/600 dpi: ""
+*fr.Translation CNGradation/Gradation: ""
+*fr.CNGradation Normal/Normal: ""
+*fr.Translation CNHalftone/Halftones: ""
+*fr.CNHalftone pattern1/Pattern 1: ""
+*fr.Translation CNJobExecMode/Job Processing: ""
+*fr.CNJobExecMode print/Print: ""
+*fr.Translation CNPdeUseJobAccount/Job Accounting: ""
+*fr.CNPdeUseJobAccount True/True: ""
+*fr.CNPdeUseJobAccount False/False: ""
+*fr.Translation CNAuthenticate/Confirm ID/Password when Printing: ""
+*fr.CNAuthenticate True/True: ""
+*fr.CNAuthenticate False/False: ""
+
+*it.Translation CNSrcOption/Numero di cassetti: ""
+*it.CNSrcOption OptCas1/1: ""
+*it.CNSrcOption OptCas2/2: ""
+*it.CNSrcOption OptCas3/3: ""
+*it.CNSrcOption OptCas4/4: ""
+*it.Translation CNDupUnit/Stampa fronte/retro: ""
+*it.CNDupUnit False/Disattivato: ""
+*it.CNDupUnit True/Attivato: ""
+*it.Translation CNOptionStaple/Pinzatura: ""
+*it.CNOptionStaple False/Disattivato: ""
+*it.CNOptionStaple True/Attivato: ""
+*it.Translation CNUseJobAccount/Gestione ID dipartimento: ""
+*it.CNUseJobAccount False/Disattivato: ""
+*it.CNUseJobAccount True/Attivato: ""
+*it.Translation PageSize/Page Size: ""
+*it.PageSize Letter/Lettera USA: ""
+*it.PageSize 11x17/11x17: ""
+*it.PageSize Legal/Legale USA: ""
+*it.PageSize A4/A4: ""
+*it.PageSize B4/B4: ""
+*it.PageSize A3/A3: ""
+*it.Translation PageRegion/Page Region: ""
+*it.PageRegion Letter/Lettera USA: ""
+*it.PageRegion 11x17/11x17: ""
+*it.PageRegion Legal/Legale USA: ""
+*it.PageRegion A4/A4: ""
+*it.PageRegion B4/B4: ""
+*it.PageRegion A3/A3: ""
+*it.Translation Collate/Finishing: ""
+*it.Collate True/Collate : ""
+*it.Translation CNDuplex/Print Style: ""
+*it.CNDuplex None/1-sided Printing: ""
+*it.CNDuplex DuplexFront/2-sided Printing: ""
+*it.Translation BindEdge/Binding Location: ""
+*it.BindEdge Left/Long Edge(Left): ""
+*it.BindEdge Top/Short Edge(Top): ""
+*it.Translation CNStaple/Staple: ""
+*it.CNStaple False/False: ""
+*it.CNStaple True/True: ""
+*it.Translation StapleLocation/StapleLocation: ""
+*it.StapleLocation TopLeft/Upper Left[Single]: ""
+*it.Translation InputSlot/Paper Source: ""
+*it.InputSlot Auto/Auto: ""
+*it.InputSlot Manual/Stack Bypass: ""
+*it.Translation Resolution/Quality: ""
+*it.Resolution 600/600 dpi: ""
+*it.Translation CNGradation/Gradation: ""
+*it.CNGradation Normal/Normal: ""
+*it.Translation CNHalftone/Halftones: ""
+*it.CNHalftone pattern1/Pattern 1: ""
+*it.Translation CNJobExecMode/Job Processing: ""
+*it.CNJobExecMode print/Print: ""
+*it.Translation CNPdeUseJobAccount/Job Accounting: ""
+*it.CNPdeUseJobAccount True/True: ""
+*it.CNPdeUseJobAccount False/False: ""
+*it.Translation CNAuthenticate/Confirm ID/Password when Printing: ""
+*it.CNAuthenticate True/True: ""
+*it.CNAuthenticate False/False: ""
+
+*ja.Translation CNSrcOption/カセットの数 : ""
+*ja.CNSrcOption OptCas1/1: ""
+*ja.CNSrcOption OptCas2/2: ""
+*ja.CNSrcOption OptCas3/3: ""
+*ja.CNSrcOption OptCas4/4: ""
+*ja.Translation CNDupUnit/両面印刷: ""
+*ja.CNDupUnit False/オフ: ""
+*ja.CNDupUnit True/オン: ""
+*ja.Translation CNOptionStaple/ホチキス: ""
+*ja.CNOptionStaple False/オフ: ""
+*ja.CNOptionStaple True/オン: ""
+*ja.Translation CNUseJobAccount/部門別ID管理: ""
+*ja.CNUseJobAccount False/オフ: ""
+*ja.CNUseJobAccount True/オン: ""
+*ja.Translation PageSize/Page Size: ""
+*ja.PageSize Letter/レター: ""
+*ja.PageSize 11x17/11x17: ""
+*ja.PageSize Legal/リーガル: ""
+*ja.PageSize A4/A4: ""
+*ja.PageSize B4/B4: ""
+*ja.PageSize A3/A3: ""
+*ja.Translation PageRegion/Page Region: ""
+*ja.PageRegion Letter/レター: ""
+*ja.PageRegion 11x17/11x17: ""
+*ja.PageRegion Legal/リーガル: ""
+*ja.PageRegion A4/A4: ""
+*ja.PageRegion B4/B4: ""
+*ja.PageRegion A3/A3: ""
+*ja.Translation Collate/排紙方法 : ""
+*ja.Collate True/ソート: ""
+*ja.Translation CNDuplex/印刷方法: ""
+*ja.CNDuplex None/片面印刷: ""
+*ja.CNDuplex DuplexFront/両面印刷: ""
+*ja.Translation BindEdge/とじ方向: ""
+*ja.BindEdge Left/長辺とじ(左): ""
+*ja.BindEdge Top/短辺とじ(上): ""
+*ja.Translation CNStaple/ステイプル: ""
+*ja.CNStaple False/しない: ""
+*ja.CNStaple True/する: ""
+*ja.Translation StapleLocation/ステイプル位置: ""
+*ja.StapleLocation TopLeft/左上(１ヵ所): ""
+*ja.Translation InputSlot/給紙部: ""
+*ja.InputSlot Auto/自動: ""
+*ja.InputSlot Manual/手差しトレイ: ""
+*ja.Translation Resolution/品質: ""
+*ja.Resolution 600/ファイン: ""
+*ja.Translation CNGradation/階調: ""
+*ja.CNGradation Normal/標準: ""
+*ja.Translation CNHalftone/モノクロ中間調: ""
+*ja.CNHalftone pattern1/パターン1: ""
+*ja.Translation CNJobExecMode/ジョブの処理方法: ""
+*ja.CNJobExecMode print/印刷: ""
+*ja.Translation CNPdeUseJobAccount/部門管理機能を使う: ""
+*ja.CNPdeUseJobAccount True/あり: ""
+*ja.CNPdeUseJobAccount False/なし: ""
+*ja.Translation CNAuthenticate/印刷時に認証を確認する: ""
+*ja.CNAuthenticate True/あり: ""
+*ja.CNAuthenticate False/なし: ""
+
+*ko.Translation CNSrcOption/카세트 수: ""
+*ko.CNSrcOption OptCas1/1: ""
+*ko.CNSrcOption OptCas2/2: ""
+*ko.CNSrcOption OptCas3/3: ""
+*ko.CNSrcOption OptCas4/4: ""
+*ko.Translation CNDupUnit/양면 인쇄: ""
+*ko.CNDupUnit False/해제: ""
+*ko.CNDupUnit True/설정: ""
+*ko.Translation CNOptionStaple/스테이플: ""
+*ko.CNOptionStaple False/해제: ""
+*ko.CNOptionStaple True/설정: ""
+*ko.Translation CNUseJobAccount/부서 ID 관리: ""
+*ko.CNUseJobAccount False/해제: ""
+*ko.CNUseJobAccount True/설정: ""
+*ko.Translation PageSize/Page Size: ""
+*ko.PageSize Letter/Letter: ""
+*ko.PageSize 11x17/11x17: ""
+*ko.PageSize Legal/Legal: ""
+*ko.PageSize A4/A4: ""
+*ko.PageSize B4/B4: ""
+*ko.PageSize A3/A3: ""
+*ko.Translation PageRegion/Page Region: ""
+*ko.PageRegion Letter/Letter: ""
+*ko.PageRegion 11x17/11x17: ""
+*ko.PageRegion Legal/Legal: ""
+*ko.PageRegion A4/A4: ""
+*ko.PageRegion B4/B4: ""
+*ko.PageRegion A3/A3: ""
+*ko.Translation Collate/Finishing: ""
+*ko.Collate True/Collate : ""
+*ko.Translation CNDuplex/Print Style: ""
+*ko.CNDuplex None/1-sided Printing: ""
+*ko.CNDuplex DuplexFront/2-sided Printing: ""
+*ko.Translation BindEdge/Binding Location: ""
+*ko.BindEdge Left/Long Edge(Left): ""
+*ko.BindEdge Top/Short Edge(Top): ""
+*ko.Translation CNStaple/Staple: ""
+*ko.CNStaple False/False: ""
+*ko.CNStaple True/True: ""
+*ko.Translation StapleLocation/StapleLocation: ""
+*ko.StapleLocation TopLeft/Upper Left[Single]: ""
+*ko.Translation InputSlot/Paper Source: ""
+*ko.InputSlot Auto/Auto: ""
+*ko.InputSlot Manual/Stack Bypass: ""
+*ko.Translation Resolution/Quality: ""
+*ko.Resolution 600/600 dpi: ""
+*ko.Translation CNGradation/Gradation: ""
+*ko.CNGradation Normal/Normal: ""
+*ko.Translation CNHalftone/Halftones: ""
+*ko.CNHalftone pattern1/Pattern 1: ""
+*ko.Translation CNJobExecMode/Job Processing: ""
+*ko.CNJobExecMode print/Print: ""
+*ko.Translation CNPdeUseJobAccount/Job Accounting: ""
+*ko.CNPdeUseJobAccount True/True: ""
+*ko.CNPdeUseJobAccount False/False: ""
+*ko.Translation CNAuthenticate/Confirm ID/Password when Printing: ""
+*ko.CNAuthenticate True/True: ""
+*ko.CNAuthenticate False/False: ""
+
+*nl.Translation CNSrcOption/Aantal laden: ""
+*nl.CNSrcOption OptCas1/1: ""
+*nl.CNSrcOption OptCas2/2: ""
+*nl.CNSrcOption OptCas3/3: ""
+*nl.CNSrcOption OptCas4/4: ""
+*nl.Translation CNDupUnit/Dubbelzijdig afdrukken: ""
+*nl.CNDupUnit False/Uit: ""
+*nl.CNDupUnit True/Aan: ""
+*nl.Translation CNOptionStaple/Nieten: ""
+*nl.CNOptionStaple False/Uit: ""
+*nl.CNOptionStaple True/Aan: ""
+*nl.Translation CNUseJobAccount/Beheer afdelings-id: ""
+*nl.CNUseJobAccount False/Uit: ""
+*nl.CNUseJobAccount True/Aan: ""
+*nl.Translation PageSize/Page Size: ""
+*nl.PageSize Letter/Letter: ""
+*nl.PageSize 11x17/11x17: ""
+*nl.PageSize Legal/Legal: ""
+*nl.PageSize A4/A4: ""
+*nl.PageSize B4/B4: ""
+*nl.PageSize A3/A3: ""
+*nl.Translation PageRegion/Page Region: ""
+*nl.PageRegion Letter/Letter: ""
+*nl.PageRegion 11x17/11x17: ""
+*nl.PageRegion Legal/Legal: ""
+*nl.PageRegion A4/A4: ""
+*nl.PageRegion B4/B4: ""
+*nl.PageRegion A3/A3: ""
+*nl.Translation Collate/Finishing: ""
+*nl.Collate True/Collate : ""
+*nl.Translation CNDuplex/Print Style: ""
+*nl.CNDuplex None/1-sided Printing: ""
+*nl.CNDuplex DuplexFront/2-sided Printing: ""
+*nl.Translation BindEdge/Binding Location: ""
+*nl.BindEdge Left/Long Edge(Left): ""
+*nl.BindEdge Top/Short Edge(Top): ""
+*nl.Translation CNStaple/Staple: ""
+*nl.CNStaple False/False: ""
+*nl.CNStaple True/True: ""
+*nl.Translation StapleLocation/StapleLocation: ""
+*nl.StapleLocation TopLeft/Upper Left[Single]: ""
+*nl.Translation InputSlot/Paper Source: ""
+*nl.InputSlot Auto/Auto: ""
+*nl.InputSlot Manual/Stack Bypass: ""
+*nl.Translation Resolution/Quality: ""
+*nl.Resolution 600/600 dpi: ""
+*nl.Translation CNGradation/Gradation: ""
+*nl.CNGradation Normal/Normal: ""
+*nl.Translation CNHalftone/Halftones: ""
+*nl.CNHalftone pattern1/Pattern 1: ""
+*nl.Translation CNJobExecMode/Job Processing: ""
+*nl.CNJobExecMode print/Print: ""
+*nl.Translation CNPdeUseJobAccount/Job Accounting: ""
+*nl.CNPdeUseJobAccount True/True: ""
+*nl.CNPdeUseJobAccount False/False: ""
+*nl.Translation CNAuthenticate/Confirm ID/Password when Printing: ""
+*nl.CNAuthenticate True/True: ""
+*nl.CNAuthenticate False/False: ""
+
+*zh_CN.Translation CNSrcOption/纸盒数: ""
+*zh_CN.CNSrcOption OptCas1/1: ""
+*zh_CN.CNSrcOption OptCas2/2: ""
+*zh_CN.CNSrcOption OptCas3/3: ""
+*zh_CN.CNSrcOption OptCas4/4: ""
+*zh_CN.Translation CNDupUnit/双面打印: ""
+*zh_CN.CNDupUnit False/关: ""
+*zh_CN.CNDupUnit True/开: ""
+*zh_CN.Translation CNOptionStaple/装订: ""
+*zh_CN.CNOptionStaple False/关: ""
+*zh_CN.CNOptionStaple True/开: ""
+*zh_CN.Translation CNUseJobAccount/部门 ID 管理: ""
+*zh_CN.CNUseJobAccount False/关: ""
+*zh_CN.CNUseJobAccount True/开: ""
+*zh_CN.Translation PageSize/Page Size: ""
+*zh_CN.PageSize Letter/Letter: ""
+*zh_CN.PageSize 11x17/11x17: ""
+*zh_CN.PageSize Legal/Legal: ""
+*zh_CN.PageSize A4/A4: ""
+*zh_CN.PageSize B4/B4: ""
+*zh_CN.PageSize A3/A3: ""
+*zh_CN.Translation PageRegion/Page Region: ""
+*zh_CN.PageRegion Letter/Letter: ""
+*zh_CN.PageRegion 11x17/11x17: ""
+*zh_CN.PageRegion Legal/Legal: ""
+*zh_CN.PageRegion A4/A4: ""
+*zh_CN.PageRegion B4/B4: ""
+*zh_CN.PageRegion A3/A3: ""
+*zh_CN.Translation Collate/Finishing: ""
+*zh_CN.Collate True/Collate : ""
+*zh_CN.Translation CNDuplex/Print Style: ""
+*zh_CN.CNDuplex None/1-sided Printing: ""
+*zh_CN.CNDuplex DuplexFront/2-sided Printing: ""
+*zh_CN.Translation BindEdge/Binding Location: ""
+*zh_CN.BindEdge Left/Long Edge(Left): ""
+*zh_CN.BindEdge Top/Short Edge(Top): ""
+*zh_CN.Translation CNStaple/Staple: ""
+*zh_CN.CNStaple False/False: ""
+*zh_CN.CNStaple True/True: ""
+*zh_CN.Translation StapleLocation/StapleLocation: ""
+*zh_CN.StapleLocation TopLeft/Upper Left[Single]: ""
+*zh_CN.Translation InputSlot/Paper Source: ""
+*zh_CN.InputSlot Auto/Auto: ""
+*zh_CN.InputSlot Manual/Stack Bypass: ""
+*zh_CN.Translation Resolution/Quality: ""
+*zh_CN.Resolution 600/600 dpi: ""
+*zh_CN.Translation CNGradation/Gradation: ""
+*zh_CN.CNGradation Normal/Normal: ""
+*zh_CN.Translation CNHalftone/Halftones: ""
+*zh_CN.CNHalftone pattern1/Pattern 1: ""
+*zh_CN.Translation CNJobExecMode/Job Processing: ""
+*zh_CN.CNJobExecMode print/Print: ""
+*zh_CN.Translation CNPdeUseJobAccount/Job Accounting: ""
+*zh_CN.CNPdeUseJobAccount True/True: ""
+*zh_CN.CNPdeUseJobAccount False/False: ""
+*zh_CN.Translation CNAuthenticate/Confirm ID/Password when Printing: ""
+*zh_CN.CNAuthenticate True/True: ""
+*zh_CN.CNAuthenticate False/False: ""
+
+*zh_TW.Translation CNSrcOption/紙匣編號: ""
+*zh_TW.CNSrcOption OptCas1/1: ""
+*zh_TW.CNSrcOption OptCas2/2: ""
+*zh_TW.CNSrcOption OptCas3/3: ""
+*zh_TW.CNSrcOption OptCas4/4: ""
+*zh_TW.Translation CNDupUnit/雙面列印: ""
+*zh_TW.CNDupUnit False/關: ""
+*zh_TW.CNDupUnit True/開: ""
+*zh_TW.Translation CNOptionStaple/裝訂: ""
+*zh_TW.CNOptionStaple False/關: ""
+*zh_TW.CNOptionStaple True/開: ""
+*zh_TW.Translation CNUseJobAccount/部門 ID 管理: ""
+*zh_TW.CNUseJobAccount False/關: ""
+*zh_TW.CNUseJobAccount True/開: ""
+*zh_TW.Translation PageSize/Page Size: ""
+*zh_TW.PageSize Letter/Letter: ""
+*zh_TW.PageSize 11x17/11x17: ""
+*zh_TW.PageSize Legal/Legal: ""
+*zh_TW.PageSize A4/A4: ""
+*zh_TW.PageSize B4/B4: ""
+*zh_TW.PageSize A3/A3: ""
+*zh_TW.Translation PageRegion/Page Region: ""
+*zh_TW.PageRegion Letter/Letter: ""
+*zh_TW.PageRegion 11x17/11x17: ""
+*zh_TW.PageRegion Legal/Legal: ""
+*zh_TW.PageRegion A4/A4: ""
+*zh_TW.PageRegion B4/B4: ""
+*zh_TW.PageRegion A3/A3: ""
+*zh_TW.Translation Collate/Finishing: ""
+*zh_TW.Collate True/Collate : ""
+*zh_TW.Translation CNDuplex/Print Style: ""
+*zh_TW.CNDuplex None/1-sided Printing: ""
+*zh_TW.CNDuplex DuplexFront/2-sided Printing: ""
+*zh_TW.Translation BindEdge/Binding Location: ""
+*zh_TW.BindEdge Left/Long Edge(Left): ""
+*zh_TW.BindEdge Top/Short Edge(Top): ""
+*zh_TW.Translation CNStaple/Staple: ""
+*zh_TW.CNStaple False/False: ""
+*zh_TW.CNStaple True/True: ""
+*zh_TW.Translation StapleLocation/StapleLocation: ""
+*zh_TW.StapleLocation TopLeft/Upper Left[Single]: ""
+*zh_TW.Translation InputSlot/Paper Source: ""
+*zh_TW.InputSlot Auto/Auto: ""
+*zh_TW.InputSlot Manual/Stack Bypass: ""
+*zh_TW.Translation Resolution/Quality: ""
+*zh_TW.Resolution 600/600 dpi: ""
+*zh_TW.Translation CNGradation/Gradation: ""
+*zh_TW.CNGradation Normal/Normal: ""
+*zh_TW.Translation CNHalftone/Halftones: ""
+*zh_TW.CNHalftone pattern1/Pattern 1: ""
+*zh_TW.Translation CNJobExecMode/Job Processing: ""
+*zh_TW.CNJobExecMode print/Print: ""
+*zh_TW.Translation CNPdeUseJobAccount/Job Accounting: ""
+*zh_TW.CNPdeUseJobAccount True/True: ""
+*zh_TW.CNPdeUseJobAccount False/False: ""
+*zh_TW.Translation CNAuthenticate/Confirm ID/Password when Printing: ""
+*zh_TW.CNAuthenticate True/True: ""
+*zh_TW.CNAuthenticate False/False: ""

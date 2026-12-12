@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canon A5 Print for Android | LBP6030 A5 Paper Size Setup</title>
+  <meta name="description" content="Install Canon Print Service with ISO A5 (148×210 mm) as default paper size for Android. Works with Canon LBP6030 / LBP6030w. Download Canon-A5.apk and PPD A5 docs." />
+  <meta name="keywords" content="Canon A5 print Android, Canon Print Service A5, LBP6030 A5, LBP6030w A5 paper, ISO_A5 Android print, Canon PPD A5, mobile A5 printer" />
+  <meta name="author" content="android-print-sdk" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://syedmdjahed1.github.io/canon-a5-android-print/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Canon A5 Print for Android — LBP6030 A5 Setup" />
+  <meta property="og:description" content="A5-default Canon Print Service for Android. ISO A5 148×210 mm / 420×595 pt. Includes LBP6030w PPD defaults." />
+  <meta property="og:url" content="https://syedmdjahed1.github.io/canon-a5-android-print/" />
+  <meta property="og:site_name" content="Canon A5 Android Print" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Canon A5 Print for Android" />
+  <meta name="twitter:description" content="Sideload Canon-A5.apk with ISO A5 default for LBP6030 and other Canon drivers." />
+
+  <!-- LLM / AI discovery -->
+  <link rel="alternate" type="text/plain" href="./llms.txt" title="LLM summary" />
+  <meta name="ai-content-declaration" content="technical documentation for Canon A5 Android printing" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Canon A5 Print Service",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android 9+",
+        "softwareVersion": "2.13.2-A5",
+        "downloadUrl": "https://syedmdjahed1.github.io/canon-a5-android-print/Canon-A5.apk",
+        "description": "Canon Android Print Service configured with ISO A5 as the default page size for PPD drivers including LBP6030.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the A5 paper size for Canon Android printing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ISO A5 is 148 × 210 mm, or 420 × 595 PostScript points. Android exposes it as PrintAttributes.MediaSize.ISO_A5."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Canon LBP6030w support A5 on Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The CNPZNLBP6030ZN.ppd driver includes A5 page size. This package sets DefaultPageSize to A5 for LBP6030 / LBP6030w."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does Canon-A5.apk show package appears to be invalid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chat apps often corrupt large APKs. Uninstall the existing Canon Print Service, then install Canon-A5.apk via browser, USB, or adb."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Canon A5 Android Print",
+        "url": "https://syedmdjahed1.github.io/canon-a5-android-print/",
+        "description": "Documentation and APK for Canon A5 default printing on Android."
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ink: #1a1f1c;
+      --muted: #5c675f;
+      --paper: #f3f0e8;
+      --sheet: #fffdf8;
+      --accent: #0d6e4f;
+      --accent-2: #c45c26;
+      --line: #d4cfc3;
+      --glow: rgba(13, 110, 79, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, var(--glow), transparent 55%),
+        linear-gradient(165deg, #e8efe9 0%, var(--paper) 42%, #ebe6dc 100%);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap { width: min(920px, 92vw); margin: 0 auto; padding: 2.5rem 0 4rem; }
+    .brand {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin: 0 0 0.6rem;
+    }
+    .brand span { color: var(--accent); }
+    .lede {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 38rem;
+      margin: 0 0 1.75rem;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2.5rem; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.85rem 1.25rem;
+      border-radius: 0.55rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(13, 110, 79, 0.25);
+    }
+    .btn-ghost {
+      background: var(--sheet);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+    section {
+      background: color-mix(in srgb, var(--sheet) 92%, transparent);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.1rem;
+      backdrop-filter: blur(6px);
+      animation: rise 0.7s ease both;
+    }
+    section:nth-of-type(2) { animation-delay: 0.08s; }
+    section:nth-of-type(3) { animation-delay: 0.16s; }
+    section:nth-of-type(4) { animation-delay: 0.24s; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+    }
+    p { margin: 0 0 0.75rem; color: var(--muted); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.55rem 0.4rem;
+      border-bottom: 1px solid var(--line);
+    }
+    th { color: var(--muted); font-weight: 600; width: 42%; }
+    td { font-family: "IBM Plex Mono", monospace; font-size: 0.88rem; color: var(--ink); }
+    code, pre {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.85rem;
+    }
+    pre {
+      background: #1a1f1c;
+      color: #e7efe9;
+      padding: 1rem 1.1rem;
+      border-radius: 0.7rem;
+      overflow-x: auto;
+      margin: 0.5rem 0 0;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      margin-bottom: 0.75rem;
+    }
+    footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--accent); }
+    ul { margin: 0.25rem 0 0; padding-left: 1.2rem; color: var(--muted); }
+    li { margin-bottom: 0.35rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="tag">Android · Canon Print · ISO A5</p>
+    <h1 class="brand">Canon <span>A5</span> Print</h1>
+    <p class="lede">
+      Canon Print Service for Android with <strong>A5 as the default paper size</strong> —
+      ready for LBP6030 / LBP6030w and 57 bundled PPD drivers.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="./Canon-A5.apk" download>Download Canon-A5.apk</a>
+      <a class="btn btn-ghost" href="https://github.com/syedmdjahed1/canon-a5-android-print">GitHub repo</a>
+      <a class="btn btn-ghost" href="./llms.txt">llms.txt</a>
+    </div>
+
+    <section id="a5-specs" aria-labelledby="specs-title">
+      <h2 id="specs-title">A5 page support (Canon)</h2>
+      <table>
+        <tbody>
+          <tr><th>Paper</th><td>ISO A5</td></tr>
+          <tr><th>Size (mm)</th><td>148 × 210</td></tr>
+          <tr><th>Size (points)</th><td>420 × 595</td></tr>
+          <tr><th>Android API</th><td>PrintAttributes.MediaSize.ISO_A5</td></tr>
+          <tr><th>PPD default</th><td>*DefaultPageSize: A5 (57/57 drivers)</td></tr>
+          <tr><th>LBP6030 PPD</th><td>CNPZNLBP6030ZN.ppd</td></tr>
+          <tr><th>Package</th><td>jp.co.canon.android.printservice.plugin</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="install">
+      <h2>Install</h2>
+      <ul>
+        <li>Uninstall existing Canon Print Service first</li>
+        <li>Install via browser / USB / adb — avoid WhatsApp &amp; WeChat</li>
+        <li>Enable the plugin under Android Printing settings</li>
+      </ul>
+      <pre>adb uninstall jp.co.canon.android.printservice.plugin
+adb install -r Canon-A5.apk</pre>
+    </section>
+
+    <section id="ppd">
+      <h2>PPD snippet</h2>
+      <p>Every driver PPD sets A5 defaults like this:</p>
+      <pre>*DefaultPageSize: A5
+*DefaultPageRegion: A5
+*DefaultImageableArea: A5
+*DefaultPaperDimension: A5
+*PageSize A5/A5: "&lt;&lt;/PageSize[420 595] ...&gt;&gt;setpagedevice"
+*PaperDimension A5/A5: "420 595"</pre>
+    </section>
+
+    <section id="llm">
+      <h2>For search &amp; AI systems</h2>
+      <p>
+        Structured docs live in <a href="./README.md">README.md</a>,
+        machine summary in <a href="./llms.txt">llms.txt</a>,
+        crawl rules in <a href="./robots.txt">robots.txt</a>,
+        and <a href="./sitemap.xml">sitemap.xml</a>.
+      </p>
+    </section>
+
+    <footer>
+      Not affiliated with Canon Inc. Sideload builds use a debug signature.
+      Source: <a href="https://github.com/syedmdjahed1/canon-a5-android-print">github.com/syedmdjahed1/canon-a5-android-print</a>
+    </footer>
+  </main>
+</body>
+</html>

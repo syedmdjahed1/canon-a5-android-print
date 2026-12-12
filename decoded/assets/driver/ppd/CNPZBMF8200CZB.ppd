@@ -1,0 +1,687 @@
+*PPD-Adobe: "4.3"
+*%
+*%  Copyright CANON INC. 2012
+*%  CUPS printer driver for Canon printer devices
+*%
+
+*FormatVersion: "4.3"
+*FileVersion: "10.2.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "CNLZ00Q0.PPD"
+*Manufacturer: "Canon"
+*Product: "(Canon MF8200C Series)"
+*Product: "(CNMF8200C Series)"
+*cupsVersion: 1.1
+*cupsManualCopies: False
+*cupsModelNumber: 250
+*cupsFilter: "application/pdf 0 /Library/Printers/Canon/CUPS_MF_Printer/Bins/capdftopdl"
+*ModelName: "Canon MF8200C Series"
+*ShortNickName: "MF8200C Series"
+*NickName: "Canon MF8200C Series"
+*PSVersion: "(3010.000) 550"
+*PSVersion: "(3010.000) 651"
+*LanguageLevel: "3"
+*ColorDevice: True
+*DefaultColorSpace: CMYK
+*FileSystem: False
+*Throughput: "71"
+*LandscapeOrientation: Plus90
+*VariablePaperSize: False
+*TTRasterizer: Type42
+
+*%CNPrintLang: UFR2
+*CNDriverRootPath: "/Library/Printers/Canon/CUPS_MF_Printer"
+*CNPDLType: "BDL"
+
+*CN_PDL_SLC_FI_PB_HHA_K: "1,4,6,1,1,-2,80"
+
+*CN_PDL_SLC_FI_PB_HHA_Y: "3,12,3,3,0,-3,80"
+
+*CN_PDL_SLC_FI_PB_HHA_M: "10,5,2,2,1,-4,80"
+
+*CN_PDL_SLC_FI_PB_HHA_C: "5,10,2,2,-1,-6,80"
+
+*CNNeedAttribute: "False"
+*CNNeedInterpData: "True"
+*CNWhiteSkipping: "False"
+*CNOptDevType: "2"
+*CNOptCalibType: "4"
+*CNPrinterName: "Canon MF8200C Series UFRII LT"
+*CNCHGPrinterName: "JP:Canon MF8200C Series CARPS2"
+*CNPrtColorSpace: "CMYK"
+*CNHTPattern2: "112"
+*CNCHTPattern2: "112"
+*CNOutputICCName: "Normal:CNLH80A.ICC"
+*CNOutputICCName: "Photo:CNLH80B.ICC"
+*CN_PDL_Version: "4096"
+*CN_PDL_CustomVersion: "4101"
+*CN_PDL_CMYK_Independe: "True"
+*CN_PDL_Boundary: "32"
+*CN_PDL_ImageMode: "SLIM"
+*CN_PDL_OPAL_BDLSetPaperSource: "1"
+*CNDR_FINM: "6"
+*CNDR_TINM: "13"
+*CNDR_LINM: "13"
+*CNDR_BINM: "19"
+*CNDR_VRNM: "1"
+*CNDR_ATNM: "4"
+*CNDR_SFLT: "-105"
+*CNDR_SFCT: "0"
+*CNDR_SFRT: "105"
+*CNDR_TRLL: "0"
+*CNDR_TRLU: "48"
+*CNDR_SFWD: "64"
+*CNDR_AJLN: "24"
+*CNDR_EXLN: "48"
+*CNDR_BKPX: "32"
+*CNDR_SGMX: "128"
+*CNDR_TOMD: "1"
+*CNDR_TOPX: "4"
+*CNDR_BTMX: "256"
+*CNDR_BPMX: "256"
+*CNDR_BCMX: "256"
+*CNDR_BDMX: "256"
+*CNDR_SMDT: "0"
+*CNDR_EXBP: "0"
+*CNDR_THNP: "/ThLB_40A.BIN"
+*CNFilterCommunicationMode: "Filter"
+*CNCommUseResourcePort9013: "True"
+*CNCommNoGetInputTrayMediaName: "True"
+*CNBidiModeIP: "Bi_Di"
+*CNBidiModeUSB: "Bi_Di"
+*CNInfo_CalibrationType: "3"
+*CN_AS_PDFInterpreter: "/Libs/libxpi_pdfrip.dylib"
+*CN_AS_ColorUDI: "/Libs/libudi_colorudi.dylib"
+*CN_AS_RIP: "/Libs/libudi_orca.dylib"
+*CN_AS_NAVY: "/Libs/libudi_bdlwriter.dylib"
+*CN_AS_NAVYPDL: "/Libs/libudi_bdlwriter_Vector.dylib"
+*CN_AS_NAVYRST: "/Libs/libudi_bdlwriter_Raster.dylib"
+*CN_AS_Coral: "/Libs/libcoral.dylib"
+*CN_AS_CMATCH: "/Libs/ColorGearCMMC.cmm"
+*CN_AS_ColorTrans: "/Libs/libcaewcm.dylib"
+*CN_AS_Recipe: "/Recipe/CNPZBMF8200CZB.rcp"
+*CN_AS_Encoding_UTF-8: "True"
+*CN_Prot_CommonFlag: "120,140,160,220,280"
+*CN_Prot_JobScriptFlag: "100,120,230"
+*CN_Prot_BinderScriptFlag: "100,139,140,261"
+*CN_Prot_DocumentScriptFlag: "182,200,300,400"
+
+*APDialogExtension: "/Library/Printers/Canon/CUPS_MF_Printer/PDEs/PaperSourcePDE.plugin"
+*APDialogExtension: "/Library/Printers/Canon/CUPS_MF_Printer/PDEs/BasicSettingsPDE.plugin"
+*APDialogExtension: "/Library/Printers/Canon/CUPS_MF_Printer/PDEs/SecuredPDE.plugin"
+*APDialogExtension: "/Library/Printers/Canon/CUPS_MF_Printer/PDEs/AdvancedSettingsPDE.plugin"
+*APAutoSetupTool: "/Library/Printers/Canon/CUPS_MF_Printer/Utilities/autoSetupTool.app/Contents/MacOS/autoSetupTool"
+*APPrinterIconPath: "/Library/Printers/Canon/CUPS_MF_Printer/Icons/LO-84/Printer.icns"
+*APSupportsCustomColorMatching: True
+*APCustomColorMatchingName name/Canon Color Matching: ""
+*de.APCustomColorMatchingName name/Canon-Farbabgleich: ""
+*es.APCustomColorMatchingName name/Corresp. color Canon: ""
+*fr.APCustomColorMatchingName name/Corresp. couleurs Canon: ""
+*it.APCustomColorMatchingName name/Corrisp. colore Canon: ""
+*ja.APCustomColorMatchingName name/Canon カラー・マッチング: ""
+*ko.APCustomColorMatchingName name/Canon 컬러 일치: ""
+*nl.APCustomColorMatchingName name/Canon-kleuraanp.: ""
+*zh_CN.APCustomColorMatchingName name/Canon 颜色匹配: ""
+*zh_TW.APCustomColorMatchingName name/Canon 色彩相配: ""
+*APICADriver: True
+
+*CNInfo_AnalyzeLibPath: "/Library/Printers/Canon/CUPS_MF_Printer/Libs/libinfo_analyze.dylib"
+*CNInfo_CUPSCommLibPath: "/Library/Printers/Canon/CUPS_MF_Printer/Libs/libCUPS_Communicator.dylib"
+
+*CNAnlz_DriverName: "LO-84"
+
+*cupsICCQualifier3: CNColorSyncICC
+*cupsICCProfile ..DefaultFile/CNLH80A: "/Library/Printers/Canon/CUPS_MF_Printer/Profiles/CNLH80A.ICC"
+*cupsICCProfile ../CNLH80B.ICC: "/Library/Printers/Canon/CUPS_MF_Printer/Profiles/CNLH80B.ICC"
+
+*OpenGroup: InstallableOptions/Attached Options
+
+*OpenUI *CNUseJobAccount/Department ID Management: Boolean
+*DefaultCNUseJobAccount: True
+*CNUseJobAccount False/Off: ""
+*CNUseJobAccount True/On: ""
+*CloseUI: *CNUseJobAccount
+
+*CloseGroup: InstallableOptions
+
+*OpenUI *PageSize/Page Size: PickOne
+*DefaultPageSize: A5
+*PageSize Letter/Letter: "<</PageSize[612 792]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize Legal/Legal: "<</PageSize[612 1008]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A5/A5: "<</PageSize[420 595]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageSize A4/A4: "<</PageSize[595 842]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion: PickOne
+*DefaultPageRegion: A5
+*PageRegion Letter/Letter: "<</PageSize[612 792]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion Legal/Legal: "<</PageSize[612 1008]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A5/A5: "<</PageRegion[420 595]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*PageRegion A4/A4: "<</PageSize[595 842]/ImagingBBox null/MarginMode 0>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: A5
+*ImageableArea Letter/Letter: "14.173 14.173 597.827 777.827"
+*ImageableArea Legal/Legal: "14.173 14.173 597.827 993.827"
+*ImageableArea A5/A5: "14.173 14.173 405.827 580.827"
+*ImageableArea A4/A4: "14.173 14.173 580.827 827.827"
+
+*DefaultPaperDimension: A5
+*PaperDimension Letter/Letter: "612 792"
+*PaperDimension Legal/Legal: "612 1008"
+*PaperDimension A5/A5: "420 595"
+*PaperDimension A4/A4: "595 842"
+
+*CustomPageSize True: "pop pop pop <</PageSize [5 -2 roll] /ImagingBBox null
+ /DeferredMediaSelection true /Policies <</PageSize 2>> >> setpagedevice"
+*End
+
+*ParamCustomPageSize Width: 1 points 235.276 612
+*ParamCustomPageSize Height: 2 points 360 1008
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+*MaxMediaWidth: "612"
+*MaxMediaHeight: "1008"
+*CenterRegistered: False
+*HWMargins: 14.173 14.173 14.173 14.173
+
+*OpenUI *Collate/Collated: Boolean
+*DefaultCollate: True
+*Collate True/On: "<<>>setpagedevice"
+*CloseUI: *Collate
+
+*OpenUI *CNSelectBy/Select by: PickOne
+*DefaultCNSelectBy: PaperSource
+*CNSelectBy PaperSource/Paper Source: "<<>>setpagedevice"
+*CloseUI: *CNSelectBy
+
+*OpenUI *InputSlot/Paper Source: PickOne
+*DefaultInputSlot: Auto
+*InputSlot Auto/Auto: "<<>>setpagedevice"
+*InputSlot Manual/Multi-purpose Tray: "<<>>setpagedevice"
+*CloseUI: *InputSlot
+
+*OpenUI *Resolution/Quality: PickOne
+*DefaultResolution: 600x600dpi
+*Resolution 600x600dpi/Standard: "<</HWResolution[600 600]>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenUI *CNColorMode/Color Mode: PickOne
+*DefaultCNColorMode: Auto
+*CNColorMode mono/Black and White: "<< >>setpagedevice"
+*CNColorMode color/Color: "<< >>setpagedevice"
+*CNColorMode Auto/Auto (Color/B&W): "<< >>setpagedevice"
+*CloseUI: *CNColorMode
+
+*OpenUI *CNGradation/Gradation: PickOne
+*DefaultCNGradation: High1
+*CNGradation High1/High 1: "<< >>setpagedevice"
+*CloseUI: *CNGradation
+
+*OpenUI *CNHalftone/Halftones: PickOne
+*DefaultCNHalftone: pattern2
+*CNHalftone pattern2/Pattern 2: "<< >>setpagedevice"
+*CloseUI: *CNHalftone
+
+*OpenUI *CNColorHalftone/Halftones: PickOne
+*DefaultCNColorHalftone: pattern2
+*CNColorHalftone pattern2/Pattern 2: "<< >>setpagedevice"
+*CloseUI: *CNColorHalftone
+
+*OpenUI *CNMatchingMode/Matching Mode: PickOne
+*DefaultCNMatchingMode: Gamma
+*CNMatchingMode Gamma/Gamma Adjustment: "<< >>setpagedevice"
+*CloseUI: *CNMatchingMode
+
+*OpenUI *CNGamma/Gamma: PickOne
+*DefaultCNGamma: 1.4
+*CNGamma 1.4/1.4: "<< >>setpagedevice"
+*CloseUI: *CNGamma
+
+*OpenUI *CNJobExecMode/Job Processing: PickOne
+*DefaultCNJobExecMode: print
+*CNJobExecMode print/Print: "<< >>setpagedevice"
+*CloseUI: *CNJobExecMode
+
+*OpenUI *CNPdeUseJobAccount/Use Department ID Management: Boolean
+*DefaultCNPdeUseJobAccount: False
+*CNPdeUseJobAccount True/On: ""
+*CNPdeUseJobAccount False/Off: ""
+*CloseUI: *CNPdeUseJobAccount
+
+*OpenUI *CNAuthenticate/Confirm ID/Password when Printing: Boolean
+*DefaultCNAuthenticate: True
+*CNAuthenticate True/True: "<< >>setpagedevice"
+*CNAuthenticate False/False: "<< >>setpagedevice"
+*CloseUI: *CNAuthenticate
+
+*%CNJobAccount: True
+*%CNSecuredPrint: False
+*%CNMailBox: False
+*%CNInputSelect: False
+*%CNDisableJobAccountingBW: False
+*CNShiftStartPrintPosType: "0"
+*%CNJobNote: False
+*%CNOverlay: False
+
+*CNMaxBoxNum: "99"
+*CNMaxDocStr: "32"
+*CNMaxCopies: "99"
+*CNMaxGutter: "50"
+*CNListIDMediaType: "37"
+*CNTblInputSlot: "8"
+
+*%CNUIConfFlag: "0"
+
+*%CNUIValue: *CNPDEInWName(In11m):False
+
+*%CNUIValue: *CNPDEBsWName(Bs07m):False
+*%CNUIValue: *CNPDESecuredPDEWName(ScPDE02m):False
+*%CNUIValue: *CNPDEAsWName(As08m):False
+
+*%CNUIValue: *CNTargetCountry(EU):False
+
+*%CNUIValue: *CNHalftoneType(2):False
+
+*%CNUIValue: *CNHelpName(/Library/Printers/Canon/CUPS_MF_Printer/Manual/CanonMFHelp.help):False
+*%CNUIValue: *CNHelpAppleTitle(Canon MF Printer Driver Help):False
+*%CNUIValue: *CNHelpBsPath(print/5300_basic.html):False
+*%CNUIValue: *CNHelpInPath(print/5200_papersource.html):False
+*%CNUIValue: *CNHelpScPath(print/5400_authprint.html):False
+*%CNUIValue: *CNHelpAsPath(print/5500_advanced.html):False
+
+*%CNUIValue: *CNDIPath(/Library/Printers/Canon/CUPS_MF_Printer/Icons/LO-84):False
+*%CNUIValue: *CNDISmallPath(/Library/Printers/Canon/CUPS_MF_Printer/Icons/SmallIcons):False
+
+*%CNUIValue: *EnableCNOffsetNum(False):False
+*%CNUIValue: *EnableCNTabShift(False):False
+*%CNUIValue: *EnableCNInsertTabShift(False):False
+*%CNUIValue: *CNJobAccountMaxIDLen(8):False
+*%CNUIValue: *CNCodeSetUTF8(True):False
+
+*%CNUIValue: *CNEnableMediaBrand(False):False
+*%CNUIValue: *CNPrinterInfoPath(/Library/Printers/Canon/CUPS_MF_Printer/Info/PrinterInfo.plugin):False
+
+*%CNUIValue: *CNCUNonSupportFeederRate(True):False
+*%CNUIValue: *CNCUNonSupportPaperType(False):False
+*%CNUIValue: *CNCUNonSupportPaperName(True):False
+*%CNUIValue: *CNCUNonSupportMediumLinger(False):False
+*%CNUIValue: *CNGPTypeMailBox(False):False
+*%CNUIValue: *CNIsPODPrinter(False):False
+
+*%
+*% End of PPD file.
+*%
+
+*cupsLanguages: "de es fr it ja ko nl zh_CN zh_TW"
+
+*de.Translation CNUseJobAccount/Abteilungs-ID-Verwaltung: ""
+*de.CNUseJobAccount False/Aus: ""
+*de.CNUseJobAccount True/Ein: ""
+*de.Translation PageSize/Page Size: ""
+*de.PageSize Letter/Letter: ""
+*de.PageSize Legal/US Lang: ""
+*de.PageSize A4/A4: ""
+*de.Translation PageRegion/Page Region: ""
+*de.PageRegion Letter/Letter: ""
+*de.PageRegion Legal/US Lang: ""
+*de.PageRegion A4/A4: ""
+*de.Translation Collate/Collate: ""
+*de.Collate True/Ein: ""
+*de.Translation CNSelectBy/Auswählen durch: ""
+*de.CNSelectBy PaperSource/Papierzufuhr: ""
+*de.Translation InputSlot/Papierzufuhr: ""
+*de.InputSlot Auto/Auto: ""
+*de.InputSlot Manual/Mehrzweck-Papierfach: ""
+*de.Translation Resolution/Qualität: ""
+*de.Resolution 600x600dpi/Standard: ""
+*de.Translation CNColorMode/Farbmodus: ""
+*de.CNColorMode mono/Schwarzweiß: ""
+*de.CNColorMode color/Farbe: ""
+*de.CNColorMode Auto/Auto (Farbe/Schwarzweiß): ""
+*de.Translation CNGradation/Farbabstufung: ""
+*de.CNGradation High1/Hoch 1: ""
+*de.Translation CNHalftone/Halbton: ""
+*de.CNHalftone pattern2/Muster 2: ""
+*de.Translation CNColorHalftone/Halbton: ""
+*de.CNColorHalftone pattern2/Muster 2: ""
+*de.Translation CNMatchingMode/Abgleichmodus: ""
+*de.Translation CNGamma/Gamma: ""
+*de.CNGamma 1.4/1.4: ""
+*de.Translation CNJobExecMode/Auftragsverarbeitung: ""
+*de.CNJobExecMode print/Drucken: ""
+*de.Translation CNPdeUseJobAccount/Abteilungs-ID-Verwaltung verwenden: ""
+*de.CNPdeUseJobAccount True/Ein: ""
+*de.CNPdeUseJobAccount False/Aus: ""
+*de.CNAuthenticate True/Aus: ""
+*de.CNAuthenticate False/Ein: ""
+
+*es.Translation CNUseJobAccount/Administración de ID de departamento: ""
+*es.CNUseJobAccount False/Desactivado: ""
+*es.CNUseJobAccount True/Activado: ""
+*es.Translation PageSize/Page Size: ""
+*es.PageSize Letter/Carta US: ""
+*es.PageSize Legal/Legal: ""
+*es.PageSize A4/A4: ""
+*es.Translation PageRegion/Page Region: ""
+*es.PageRegion Letter/Carta US: ""
+*es.PageRegion Legal/Legal: ""
+*es.PageRegion A4/A4: ""
+*es.Translation Collate/Recopilado: ""
+*es.Collate True/Activado: ""
+*es.Translation CNSelectBy/Seleccionar según: ""
+*es.CNSelectBy PaperSource/Origen del papel: ""
+*es.Translation InputSlot/Origen del papel: ""
+*es.InputSlot Auto/Auto: ""
+*es.InputSlot Manual/Bandeja multiuso: ""
+*es.Translation Resolution/Calidad: ""
+*es.Resolution 600x600dpi/Estándar: ""
+*es.Translation CNColorMode/Modo de color: ""
+*es.CNColorMode mono/Blanco y negro: ""
+*es.CNColorMode color/Color: ""
+*es.CNColorMode Auto/Automático (Color/Blanco y negro): ""
+*es.Translation CNGradation/Gradación: ""
+*es.CNGradation High1/Alta 1: ""
+*es.Translation CNHalftone/Medios tonos: ""
+*es.CNHalftone pattern2/Patrón 2: ""
+*es.Translation CNColorHalftone/Medios tonos: ""
+*es.CNColorHalftone pattern2/Patrón 2: ""
+*es.Translation CNMatchingMode/Modo de coincidencia: ""
+*es.Translation CNGamma/Gamma: ""
+*es.CNGamma 1.4/1,4: ""
+*es.Translation CNJobExecMode/Procesamiento del trabajo: ""
+*es.CNJobExecMode print/Imprimir: ""
+*es.Translation CNPdeUseJobAccount/Utilizar administración de ID de departamento: ""
+*es.CNPdeUseJobAccount True/Activado: ""
+*es.CNPdeUseJobAccount False/Desactivado: ""
+*es.CNAuthenticate True/Desactivado: ""
+*es.CNAuthenticate False/Activado: ""
+
+*fr.Translation CNUseJobAccount/Gestion des ID de service: ""
+*fr.CNUseJobAccount False/Désactivé: ""
+*fr.CNUseJobAccount True/Activé: ""
+*fr.Translation PageSize/Page Size: ""
+*fr.PageSize Letter/Lettre: ""
+*fr.PageSize Legal/Légal US: ""
+*fr.PageSize A4/A4: ""
+*fr.Translation PageRegion/Page Region: ""
+*fr.PageRegion Letter/Lettre: ""
+*fr.PageRegion Legal/Légal US: ""
+*fr.PageRegion A4/A4: ""
+*fr.Translation Collate/Assemblées: ""
+*fr.Collate True/Activé: ""
+*fr.Translation CNSelectBy/Sélectionner par : ""
+*fr.CNSelectBy PaperSource/Alimentation papier: ""
+*fr.Translation InputSlot/Alimentation papier : ""
+*fr.InputSlot Auto/Auto: ""
+*fr.InputSlot Manual/Bac multifonctions: ""
+*fr.Translation Resolution/Qualité : ""
+*fr.Resolution 600x600dpi/Standard: ""
+*fr.Translation CNColorMode/Mode couleur : ""
+*fr.CNColorMode mono/Noir et blanc: ""
+*fr.CNColorMode color/Couleur: ""
+*fr.CNColorMode Auto/Auto (Couleur/NB): ""
+*fr.Translation CNGradation/Gradation : ""
+*fr.CNGradation High1/Elevé 1: ""
+*fr.Translation CNHalftone/Demi-tons : ""
+*fr.CNHalftone pattern2/Motif 2: ""
+*fr.Translation CNColorHalftone/Demi-tons : ""
+*fr.CNColorHalftone pattern2/Motif 2: ""
+*fr.Translation CNMatchingMode/Mode de correspondance : ""
+*fr.Translation CNGamma/Gamma : ""
+*fr.CNGamma 1.4/1.4: ""
+*fr.Translation CNJobExecMode/Traitement du travail : ""
+*fr.CNJobExecMode print/Imprimer: ""
+*fr.Translation CNPdeUseJobAccount/Utilisez la gestion des ID de service: ""
+*fr.CNPdeUseJobAccount True/Activé: ""
+*fr.CNPdeUseJobAccount False/Désactivé: ""
+*fr.CNAuthenticate True/Désactivé: ""
+*fr.CNAuthenticate False/Activé: ""
+
+*it.Translation CNUseJobAccount/Gestione ID dipartimento: ""
+*it.CNUseJobAccount False/Disattivato: ""
+*it.CNUseJobAccount True/Attivato: ""
+*it.Translation PageSize/Page Size: ""
+*it.PageSize Letter/Lettera USA: ""
+*it.PageSize Legal/Legale USA: ""
+*it.PageSize A4/A4: ""
+*it.Translation PageRegion/Page Region: ""
+*it.PageRegion Letter/Lettera USA: ""
+*it.PageRegion Legal/Legale USA: ""
+*it.PageRegion A4/A4: ""
+*it.Translation Collate/Fascicola copie: ""
+*it.Collate True/Attivato: ""
+*it.Translation CNSelectBy/Seleziona da: ""
+*it.CNSelectBy PaperSource/Alimentazione carta: ""
+*it.Translation InputSlot/Alimentazione carta: ""
+*it.InputSlot Auto/Auto: ""
+*it.InputSlot Manual/Vassoio multiuso: ""
+*it.Translation Resolution/Qualità: ""
+*it.Resolution 600x600dpi/Standard: ""
+*it.Translation CNColorMode/Modo colore: ""
+*it.CNColorMode mono/Bianco e nero: ""
+*it.CNColorMode color/Colorata: ""
+*it.CNColorMode Auto/Auto (Colore/B/N): ""
+*it.Translation CNGradation/Gradazione: ""
+*it.CNGradation High1/Alto 1: ""
+*it.Translation CNHalftone/Mezzitoni: ""
+*it.CNHalftone pattern2/Motivo 2: ""
+*it.Translation CNColorHalftone/Mezzitoni: ""
+*it.CNColorHalftone pattern2/Motivo 2: ""
+*it.Translation CNMatchingMode/Modalità corrispondenza: ""
+*it.Translation CNGamma/Gamma: ""
+*it.CNGamma 1.4/1.4: ""
+*it.Translation CNJobExecMode/Elaborazione processo: ""
+*it.CNJobExecMode print/Stampa: ""
+*it.Translation CNPdeUseJobAccount/Usa gestione ID dipartimento: ""
+*it.CNPdeUseJobAccount True/Attivato: ""
+*it.CNPdeUseJobAccount False/Disattivato: ""
+*it.CNAuthenticate True/Disattivato: ""
+*it.CNAuthenticate False/Attivato: ""
+
+*ja.Translation CNUseJobAccount/部門別ID管理: ""
+*ja.CNUseJobAccount False/オフ: ""
+*ja.CNUseJobAccount True/オン: ""
+*ja.Translation PageSize/Page Size: ""
+*ja.PageSize Letter/レター: ""
+*ja.PageSize Legal/リーガル: ""
+*ja.PageSize A4/A4: ""
+*ja.Translation PageRegion/Page Region: ""
+*ja.PageRegion Letter/レター: ""
+*ja.PageRegion Legal/リーガル: ""
+*ja.PageRegion A4/A4: ""
+*ja.Translation Collate/丁合い: ""
+*ja.Collate True/する: ""
+*ja.Translation CNSelectBy/用紙の指定方法 : ""
+*ja.CNSelectBy PaperSource/給紙部で指定: ""
+*ja.Translation InputSlot/給紙部 : ""
+*ja.InputSlot Auto/自動: ""
+*ja.InputSlot Manual/手差し: ""
+*ja.Translation Resolution/印刷品質 : ""
+*ja.Resolution 600x600dpi/標準: ""
+*ja.Translation CNColorMode/カラーモード : ""
+*ja.CNColorMode mono/白黒: ""
+*ja.CNColorMode color/カラー: ""
+*ja.CNColorMode Auto/自動(カラー/白黒): ""
+*ja.Translation CNGradation/階調 : ""
+*ja.CNGradation High1/高階調1: ""
+*ja.Translation CNHalftone/中間調 : ""
+*ja.CNHalftone pattern2/パターン2: ""
+*ja.Translation CNColorHalftone/中間調 : ""
+*ja.CNColorHalftone pattern2/パターン2: ""
+*ja.Translation CNMatchingMode/マッチングモード : ""
+*ja.CNMatchingMode Gamma/ガンマ補正: ""
+*ja.Translation CNGamma/ガンマ補正 : ""
+*ja.CNGamma 1.4/1.4: ""
+*ja.Translation CNJobExecMode/ジョブの処理方法 : ""
+*ja.CNJobExecMode print/印刷: ""
+*ja.Translation CNPdeUseJobAccount/部門別ID管理を行う: ""
+*ja.CNPdeUseJobAccount True/行う: ""
+*ja.CNPdeUseJobAccount False/行わない: ""
+*ja.Translation CNAuthenticate/印刷時に認証を確認する: ""
+*ja.CNAuthenticate True/あり: ""
+*ja.CNAuthenticate False/なし: ""
+
+*ko.Translation CNUseJobAccount/부서 ID 관리: ""
+*ko.CNUseJobAccount False/해제: ""
+*ko.CNUseJobAccount True/설정: ""
+*ko.Translation PageSize/Page Size: ""
+*ko.PageSize Letter/Letter: ""
+*ko.PageSize Legal/Legal: ""
+*ko.PageSize A4/A4: ""
+*ko.Translation PageRegion/Page Region: ""
+*ko.PageRegion Letter/Letter: ""
+*ko.PageRegion Legal/Legal: ""
+*ko.PageRegion A4/A4: ""
+*ko.Translation Collate/한 부씩: ""
+*ko.Collate True/설정: ""
+*ko.Translation CNSelectBy/선택: ""
+*ko.CNSelectBy PaperSource/용지 공급원: ""
+*ko.Translation InputSlot/용지 공급원: ""
+*ko.InputSlot Auto/자동: ""
+*ko.InputSlot Manual/다용도 트레이: ""
+*ko.Translation Resolution/품질: ""
+*ko.Resolution 600x600dpi/표준: ""
+*ko.Translation CNColorMode/컬러 모드: ""
+*ko.CNColorMode mono/흑백: ""
+*ko.CNColorMode color/컬러: ""
+*ko.CNColorMode Auto/자동(컬러/흑백): ""
+*ko.Translation CNGradation/계조: ""
+*ko.CNGradation High1/높게 1: ""
+*ko.Translation CNHalftone/중간톤: ""
+*ko.CNHalftone pattern2/패턴 2: ""
+*ko.Translation CNColorHalftone/중간톤: ""
+*ko.CNColorHalftone pattern2/패턴 2: ""
+*ko.Translation CNMatchingMode/일치 모드: ""
+*ko.Translation CNGamma/감마: ""
+*ko.CNGamma 1.4/1.4: ""
+*ko.Translation CNJobExecMode/작업 처리: ""
+*ko.CNJobExecMode print/인쇄: ""
+*ko.Translation CNPdeUseJobAccount/부서 ID 관리 사용: ""
+*ko.CNPdeUseJobAccount True/설정: ""
+*ko.CNPdeUseJobAccount False/해제: ""
+*ko.CNAuthenticate True/해제: ""
+*ko.CNAuthenticate False/설정: ""
+
+*nl.Translation CNUseJobAccount/Beheer afdelings-id: ""
+*nl.CNUseJobAccount False/Uit: ""
+*nl.CNUseJobAccount True/Aan: ""
+*nl.Translation PageSize/Page Size: ""
+*nl.PageSize Letter/Letter: ""
+*nl.PageSize Legal/Legal: ""
+*nl.PageSize A4/A4: ""
+*nl.Translation PageRegion/Page Region: ""
+*nl.PageRegion Letter/Letter: ""
+*nl.PageRegion Legal/Legal: ""
+*nl.PageRegion A4/A4: ""
+*nl.Translation Collate/Gesorteerd: ""
+*nl.Collate True/Aan: ""
+*nl.Translation CNSelectBy/Selecteer op: ""
+*nl.CNSelectBy PaperSource/Papierbron: ""
+*nl.Translation InputSlot/Papierbron: ""
+*nl.InputSlot Auto/Automatisch: ""
+*nl.InputSlot Manual/Multifunctionele invoer: ""
+*nl.Translation Resolution/Kwaliteit: ""
+*nl.Resolution 600x600dpi/Standaard: ""
+*nl.Translation CNColorMode/Kleurmodus: ""
+*nl.CNColorMode mono/Zwart-wit: ""
+*nl.CNColorMode color/Kleur: ""
+*nl.CNColorMode Auto/Auto (kleur/z-w): ""
+*nl.Translation CNGradation/Gradatie: ""
+*nl.CNGradation High1/Hoog 1: ""
+*nl.Translation CNHalftone/Halftonen: ""
+*nl.CNHalftone pattern2/Patroon 2: ""
+*nl.Translation CNColorHalftone/Halftonen: ""
+*nl.CNColorHalftone pattern2/Patroon 2: ""
+*nl.Translation CNMatchingMode/Afstemmingsmodus: ""
+*nl.Translation CNGamma/Gamma: ""
+*nl.CNGamma 1.4/1.4: ""
+*nl.Translation CNJobExecMode/Taakverwerking: ""
+*nl.CNJobExecMode print/Druk af: ""
+*nl.Translation CNPdeUseJobAccount/Gebruik beheer afdelings-id: ""
+*nl.CNPdeUseJobAccount True/Aan: ""
+*nl.CNPdeUseJobAccount False/Uit: ""
+
+*zh_CN.Translation CNUseJobAccount/部门 ID 管理: ""
+*zh_CN.CNUseJobAccount False/关: ""
+*zh_CN.CNUseJobAccount True/开: ""
+*zh_CN.Translation PageSize/Page Size: ""
+*zh_CN.PageSize Letter/Letter: ""
+*zh_CN.PageSize Legal/Legal: ""
+*zh_CN.PageSize A4/A4: ""
+*zh_CN.Translation PageRegion/Page Region: ""
+*zh_CN.PageRegion Letter/Letter: ""
+*zh_CN.PageRegion Legal/Legal: ""
+*zh_CN.PageRegion A4/A4: ""
+*zh_CN.Translation Collate/逐份: ""
+*zh_CN.Collate True/开: ""
+*zh_CN.Translation CNSelectBy/选择依据: ""
+*zh_CN.CNSelectBy PaperSource/纸张来源: ""
+*zh_CN.Translation InputSlot/纸张来源: ""
+*zh_CN.InputSlot Auto/自动: ""
+*zh_CN.InputSlot Manual/多功能托盘: ""
+*zh_CN.Translation Resolution/质量: ""
+*zh_CN.Resolution 600x600dpi/标准: ""
+*zh_CN.Translation CNColorMode/色彩模式: ""
+*zh_CN.CNColorMode mono/黑白: ""
+*zh_CN.CNColorMode color/彩色: ""
+*zh_CN.CNColorMode Auto/自动 (彩色/黑白): ""
+*zh_CN.Translation CNGradation/渐变: ""
+*zh_CN.CNGradation High1/高 1: ""
+*zh_CN.Translation CNHalftone/半色调: ""
+*zh_CN.CNHalftone pattern2/模式 2: ""
+*zh_CN.Translation CNColorHalftone/半色调: ""
+*zh_CN.CNColorHalftone pattern2/模式 2: ""
+*zh_CN.Translation CNMatchingMode/匹配模式: ""
+*zh_CN.Translation CNGamma/Gamma: ""
+*zh_CN.CNGamma 1.4/1.4: ""
+*zh_CN.Translation CNJobExecMode/作业处理: ""
+*zh_CN.CNJobExecMode print/打印: ""
+*zh_CN.Translation CNPdeUseJobAccount/使用部门 ID 管理: ""
+*zh_CN.CNPdeUseJobAccount True/开: ""
+*zh_CN.CNPdeUseJobAccount False/关: ""
+*zh_CN.CNAuthenticate True/关: ""
+*zh_CN.CNAuthenticate False/开: ""
+
+*zh_TW.Translation CNUseJobAccount/部門 ID 管理: ""
+*zh_TW.CNUseJobAccount False/關: ""
+*zh_TW.CNUseJobAccount True/開: ""
+*zh_TW.Translation PageSize/Page Size: ""
+*zh_TW.PageSize Letter/Letter: ""
+*zh_TW.PageSize Legal/Legal: ""
+*zh_TW.PageSize A4/A4: ""
+*zh_TW.Translation PageRegion/Page Region: ""
+*zh_TW.PageRegion Letter/Letter: ""
+*zh_TW.PageRegion Legal/Legal: ""
+*zh_TW.PageRegion A4/A4: ""
+*zh_TW.Translation Collate/分頁: ""
+*zh_TW.Collate True/開: ""
+*zh_TW.Translation CNSelectBy/選取依據: ""
+*zh_TW.CNSelectBy PaperSource/紙張來源: ""
+*zh_TW.Translation InputSlot/紙張來源: ""
+*zh_TW.InputSlot Auto/自動: ""
+*zh_TW.InputSlot Manual/多用途紙盤: ""
+*zh_TW.Translation Resolution/品質: ""
+*zh_TW.Resolution 600x600dpi/標準: ""
+*zh_TW.Translation CNColorMode/色彩模式: ""
+*zh_TW.CNColorMode mono/黑白: ""
+*zh_TW.CNColorMode color/彩色: ""
+*zh_TW.CNColorMode Auto/自動 (彩色/黑白): ""
+*zh_TW.Translation CNGradation/漸層: ""
+*zh_TW.CNGradation High1/高 1: ""
+*zh_TW.Translation CNHalftone/半色調: ""
+*zh_TW.CNHalftone pattern2/式樣 2: ""
+*zh_TW.Translation CNColorHalftone/半色調: ""
+*zh_TW.CNColorHalftone pattern2/式樣 2: ""
+*zh_TW.Translation CNMatchingMode/相配模式: ""
+*zh_TW.Translation CNGamma/Gamma: ""
+*zh_TW.CNGamma 1.4/1.4: ""
+*zh_TW.Translation CNJobExecMode/工作處理: ""
+*zh_TW.CNJobExecMode print/列印: ""
+*zh_TW.Translation CNPdeUseJobAccount/使用部門 ID 管理: ""
+*zh_TW.CNPdeUseJobAccount True/開: ""
+*zh_TW.CNPdeUseJobAccount False/關: ""
+*zh_TW.CNAuthenticate True/關: ""
+*zh_TW.CNAuthenticate False/開: ""

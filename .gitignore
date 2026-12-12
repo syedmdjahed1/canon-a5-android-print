@@ -1,0 +1,32 @@
+# Secrets / local signing
+tools/*.keystore
+*.jks
+*.keystore
+
+# Large downloadable tooling (install via release notes)
+tools/apktool.jar
+
+# Build intermediates
+build/
+decoded/build/
+*.idsig
+
+# Heavy proprietary decode artifacts (APK + A5 PPDs are enough to rebuild/docs)
+decoded/smali/
+decoded/lib/
+decoded/original/
+decoded/unknown/
+decoded/res/
+decoded/assets/fonts/
+decoded/assets/icc/
+decoded/assets/eula/
+decoded/assets/dexopt/
+decoded/assets/driver/bin/
+decoded/assets/driver/dat/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
